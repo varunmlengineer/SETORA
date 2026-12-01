@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setora: repayments</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:#070807;-webkit-font-smoothing:antialiased}
+a{color:#F4F2EA;text-decoration:none}a:hover{color:#D7FF78}
+input::placeholder{color:#7F8A80}
+input:focus,select:focus{outline:2px solid #D7FF78;outline-offset:1px}
+@media (max-width:900px){
+.s-desk{display:none !important}
+}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column;background:#070807;color:#F4F2EA;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.5">
+<header style="border-bottom:1px solid #1C2520;padding:0 clamp(16px,4vw,48px)">
+<div style="max-width:1280px;margin:0 auto">
+<div style="display:flex;align-items:center;gap:14px;min-height:64px">
+<a href="BorrowerDashboard.dc.html" style="display:flex;align-items:center;min-height:44px"><img src="/_blob/bcfc0cd264330ec07d7db2c24da1fdfb" alt="Setora" width="500" height="100" style="display:block;height:26px;width:auto"></a>
+<span style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:3px 8px;background:#F4F2EA;color:#070807">BORROWER</span>
+<span style="flex:1"></span>
+<span class="s-desk" style="font-size:14px;color:#B4BAAF">Aarav Mehta</span>
+<a href="Main.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14px">Log out</a>
+</div>
+<nav aria-label="Borrower" style="display:flex;gap:28px;overflow-x:auto;white-space:nowrap;font-size:14.5px">
+<a href="BorrowerDashboard.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Dashboard</a>
+<a href="BorrowerApplications.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Applications</a>
+<a href="BorrowerRepayments.dc.html" style="display:flex;align-items:center;min-height:46px;box-sizing:border-box;border-bottom:2px solid #D7FF78">Repayments</a>
+<a href="BorrowerAudit.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Audit trail</a>
+</nav>
+</div>
+</header>
+<main style="flex:1;padding:clamp(24px,3.5vw,48px) clamp(16px,4vw,48px) 64px">
+<div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h1 style="margin:0;font-stretch:125%;font-weight:600;font-size:clamp(28px,2.8vw,40px);line-height:1.05;letter-spacing:-.02em">Repayments</h1>
+<p style="margin:0;max-width:44em;font-size:16px;color:#B4BAAF">Record simulated repayments against your fully funded loan. No payment is processed.</p>
+</div>
+<section style="box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px"><span style="font-size:13.5px;color:#A9B0A6">Loan <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">LN-7Q4K2M</span></span><span style="font-size:13.5px;color:#B4BAAF">24 months at an indicative 12.50% a year</span></div>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:18px 24px">
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Total repayable</dt><dd style="margin:0;font-family:var(--mono);font-size:28px;line-height:1.2">₹1,25,000</dd><dd style="margin:0;font-size:13.5px;color:#B4BAAF">₹1,00,000 principal + ₹25,000 simple interest</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Repaid so far</dt><dd style="margin:0;font-family:var(--mono);font-size:28px;line-height:1.2">₹30,000</dd><dd style="margin:0;font-size:13.5px;color:#B4BAAF">3 repayments recorded</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Outstanding balance</dt><dd style="margin:0;font-family:var(--mono);font-size:28px;line-height:1.2;color:#D7FF78">₹95,000</dd><dd style="margin:0;font-size:13.5px;color:#B4BAAF">24% of the total repaid</dd></div>
+</dl>
+<div aria-hidden="true" style="height:8px;background:#1C2520"><div style="width:24%;height:100%;background:#D7FF78"></div></div>
+</section>
+<div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:16px">
+<section style="flex:1 1 340px;min-width:0;box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Record a simulated repayment</h2>
+<div style="display:flex;flex-direction:column;gap:7px">
+<label for="rp-loan" style="font-size:13.5px;color:#B4BAAF">Loan</label>
+<select id="rp-loan" style="box-sizing:border-box;width:100%;height:48px;padding:0 12px;background:#070807;border:1px solid #3B4A40;border-radius:0;color:#F4F2EA;font:inherit;font-size:15.5px">
+<option>LN-7Q4K2M · ₹95,000 outstanding</option>
+</select>
+</div>
+<div style="display:flex;flex-direction:column;gap:7px">
+<label for="rp-amount" style="font-size:13.5px;color:#B4BAAF">Repayment amount</label>
+<div style="display:flex;background:#070807;border:1px solid #3B4A40">
+<span style="display:flex;align-items:center;padding-left:14px;font-family:var(--mono);color:#A9B0A6">₹</span>
+<input id="rp-amount" type="text" inputmode="numeric" placeholder="e.g. 10,000" style="flex:1;min-width:0;box-sizing:border-box;height:46px;padding:0 14px 0 8px;background:transparent;border:0;border-radius:0;color:#F4F2EA;font-family:var(--mono);font-size:15px">
+</div>
+<span style="font-size:13px;line-height:1.5;color:#A9B0A6">More than zero, and no more than the outstanding balance of ₹95,000.</span>
+</div>
+<button type="button" style="align-self:flex-start;display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:#D7FF78;color:#070807;border:0;font:inherit;font-weight:600;font-size:15.5px;border-radius:14px 0 14px 0;cursor:pointer;white-space:nowrap">Record repayment</button>
+<p style="margin:0;display:flex;align-items:flex-start;gap:12px;font-size:13.5px;line-height:1.6;color:#B4BAAF"><span style="flex:none;width:8px;height:8px;margin-top:7px;background:#D7FF78"></span><span>Each repayment is saved, the balance is updated, and a hash of the record is queued for the audit trail.</span></p>
+</section>
+<section style="flex:1.7 1 480px;min-width:0;box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px"><h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Repayment history</h2><a href="BorrowerAudit.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14px;color:#D7FF78">Audit trail →</a></div>
+<div style="overflow-x:auto">
+<div style="min-width:560px;font-size:14.5px">
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1.1fr 1.2fr;gap:16px;padding:10px 0;font-size:12.5px;color:#A9B0A6"><span>Recorded</span><span>Amount</span><span>Balance after</span><span>Audit record</span></div>
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1.1fr 1.2fr;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #232D27"><span style="font-family:var(--mono);font-size:13.5px">12 Nov 2026, 09:12</span><span style="font-family:var(--mono)">₹10,000</span><span style="font-family:var(--mono)">₹95,000</span><span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#E8A45E;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#E8A45E"></span>SUBMITTED</span></div>
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1.1fr 1.2fr;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #232D27"><span style="font-family:var(--mono);font-size:13.5px">05 Oct 2026, 09:40</span><span style="font-family:var(--mono)">₹10,000</span><span style="font-family:var(--mono)">₹1,05,000</span><span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#56D6B0;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#56D6B0"></span>CONFIRMED</span></div>
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1.1fr 1.2fr;align-items:center;gap:16px;padding:14px 0;border-top:1px solid #232D27"><span style="font-family:var(--mono);font-size:13.5px">05 Sep 2026, 11:05</span><span style="font-family:var(--mono)">₹10,000</span><span style="font-family:var(--mono)">₹1,15,000</span><span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#56D6B0;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#56D6B0"></span>CONFIRMED</span></div>
+</div>
+</div>
+<p style="margin:8px 0 0;font-size:13.5px;line-height:1.6;color:#B4BAAF">A record shows as confirmed only after its blockchain transaction has been verified.</p>
+</section>
+</div>
+</div>
+</main>
+<footer style="border-top:1px solid #1C2520;padding:16px clamp(16px,4vw,48px)"><div style="max-width:1280px;margin:0 auto;font-size:12.5px;color:#8C968C">Simulated academic prototype. No real money is transferred, and risk estimates are not guarantees of repayment.</div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

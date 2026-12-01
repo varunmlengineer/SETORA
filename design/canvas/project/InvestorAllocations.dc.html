@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setora: investor allocations</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:#070807;-webkit-font-smoothing:antialiased}
+a{color:#F4F2EA;text-decoration:none}a:hover{color:#D7FF78}
+@media (max-width:900px){
+.s-desk{display:none !important}
+}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column;background:#070807;color:#F4F2EA;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.5">
+<header style="border-bottom:1px solid #1C2520;padding:0 clamp(16px,4vw,48px)">
+<div style="max-width:1280px;margin:0 auto">
+<div style="display:flex;align-items:center;gap:14px;min-height:64px">
+<a href="InvestorDashboard.dc.html" style="display:flex;align-items:center;min-height:44px"><img src="/_blob/bcfc0cd264330ec07d7db2c24da1fdfb" alt="Setora" width="500" height="100" style="display:block;height:26px;width:auto"></a>
+<span style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:3px 8px;background:#D7FF78;color:#070807">INVESTOR</span>
+<span style="flex:1"></span>
+<span class="s-desk" style="font-size:14px;color:#B4BAAF">Priya Nair</span>
+<a href="Main.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14px">Log out</a>
+</div>
+<nav aria-label="Investor" style="display:flex;gap:28px;overflow-x:auto;white-space:nowrap;font-size:14.5px">
+<a href="InvestorDashboard.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Dashboard</a>
+<a href="InvestorMarketplace.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Marketplace</a>
+<a href="InvestorAllocations.dc.html" style="display:flex;align-items:center;min-height:46px;box-sizing:border-box;border-bottom:2px solid #D7FF78">Allocations</a>
+<a href="InvestorHistory.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">History</a>
+<a href="InvestorAudit.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Audit trail</a>
+</nav>
+</div>
+</header>
+<main style="flex:1;padding:clamp(24px,3.5vw,48px) clamp(16px,4vw,48px) 64px">
+<div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h1 style="margin:0;font-stretch:125%;font-weight:600;font-size:clamp(28px,2.8vw,40px);line-height:1.05;letter-spacing:-.02em">Allocations</h1>
+<p style="margin:0;font-size:16px;color:#B4BAAF">What the matching engine has allocated from your capital, loan by loan.</p>
+</div>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px 24px;border-top:1px solid #3B4A40;border-bottom:1px solid #232D27;padding:18px 0">
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Allocated</dt><dd style="margin:0;font-family:var(--mono);font-size:26px;line-height:1.2">₹60,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Available</dt><dd style="margin:0;font-family:var(--mono);font-size:26px;line-height:1.2">₹40,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Last matching run</dt><dd style="margin:0;font-family:var(--mono);font-size:17px;line-height:1.85">21 Oct 2026, 15:20</dd></div>
+</dl>
+<section style="box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px">
+<span style="flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;background:#D7FF78;color:#070807;font-stretch:125%;font-weight:600;font-size:22px">B</span>
+<span style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column"><span style="font-family:var(--mono);font-size:14px">LN-7Q4K2M</span><span style="font-size:13.5px;color:#B4BAAF">Home improvement · 24 months · 12.50%</span></span>
+<span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#56D6B0;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#56D6B0"></span>FULLY FUNDED</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px"><span style="font-size:13.5px;color:#A9B0A6">Your allocation</span><span style="font-family:var(--mono);font-size:30px;line-height:1.15;color:#D7FF78">₹40,000</span><span style="font-size:13.5px;color:#B4BAAF">40% of the loan · allocated <span style="font-family:var(--mono)">03 Aug 2026, 14:02</span></span></div>
+<div role="img" aria-label="You 40 percent, Investor B 35 percent, Investor C 25 percent" style="display:flex;gap:3px;height:34px;font-family:var(--mono);font-size:12px;font-weight:500;white-space:nowrap">
+<span style="width:40%;display:flex;align-items:center;padding-left:10px;box-sizing:border-box;overflow:hidden;background:#D7FF78;color:#070807">You 40%</span>
+<span style="width:35%;display:flex;align-items:center;padding-left:10px;box-sizing:border-box;overflow:hidden;background:#3B4A40;color:#F4F2EA">B 35%</span>
+<span style="width:25%;display:flex;align-items:center;padding-left:10px;box-sizing:border-box;overflow:hidden;background:#56655A;color:#F4F2EA">C 25%</span>
+</div>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:12px 24px;font-size:14px">
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Loan requirement</dt><dd style="margin:0;font-family:var(--mono)">₹1,00,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Total funded</dt><dd style="margin:0;font-family:var(--mono)">₹1,00,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Remaining</dt><dd style="margin:0;font-family:var(--mono)">₹0</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Funding progress</dt><dd style="margin:0;font-family:var(--mono)">100%</dd></div>
+</dl>
+</section>
+<section style="box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px">
+<span style="flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;background:#D7FF78;color:#070807;font-stretch:125%;font-weight:600;font-size:22px">C</span>
+<span style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column"><span style="font-family:var(--mono);font-size:14px">LN-3H9T6X</span><span style="font-size:13.5px;color:#B4BAAF">Debt consolidation · 12 months · 15.00%</span></span>
+<span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;white-space:nowrap"><span style="box-sizing:border-box;width:7px;height:7px;border-radius:50%;border:1px solid #F4F2EA"></span>PARTIALLY FUNDED</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px"><span style="font-size:13.5px;color:#A9B0A6">Your allocation</span><span style="font-family:var(--mono);font-size:30px;line-height:1.15;color:#D7FF78">₹20,000</span><span style="font-size:13.5px;color:#B4BAAF">33% of the loan · allocated <span style="font-family:var(--mono)">21 Oct 2026, 15:20</span></span></div>
+<div role="img" aria-label="You 33 percent, Investor D 42 percent, 25 percent still open" style="display:flex;gap:3px;height:34px;font-family:var(--mono);font-size:12px;font-weight:500;white-space:nowrap">
+<span style="width:33.3%;display:flex;align-items:center;padding-left:10px;box-sizing:border-box;overflow:hidden;background:#D7FF78;color:#070807">You 33%</span>
+<span style="width:41.7%;display:flex;align-items:center;padding-left:10px;box-sizing:border-box;overflow:hidden;background:#3B4A40;color:#F4F2EA">D 42%</span>
+<span style="width:25%;display:flex;align-items:center;padding-left:10px;box-sizing:border-box;overflow:hidden;border:1px dashed #6B766C;color:#B4BAAF">Open 25%</span>
+</div>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:12px 24px;font-size:14px">
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Loan requirement</dt><dd style="margin:0;font-family:var(--mono)">₹60,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Total funded</dt><dd style="margin:0;font-family:var(--mono)">₹45,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Remaining</dt><dd style="margin:0;font-family:var(--mono)">₹15,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Funding progress</dt><dd style="margin:0;font-family:var(--mono)">75%</dd></div>
+</dl>
+</section>
+<section style="box-sizing:border-box;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">How the engine allocated this</h2>
+<ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px 28px;font-size:14.5px;line-height:1.55;color:#B4BAAF">
+<li style="display:flex;gap:14px;border-top:1px solid #3B4A40;padding-top:14px"><span style="flex:none;font-family:var(--mono);font-size:13px;color:#D7FF78">01</span>Eligible loan requests and investors with available capital are retrieved.</li>
+<li style="display:flex;gap:14px;border-top:1px solid #3B4A40;padding-top:14px"><span style="flex:none;font-family:var(--mono);font-size:13px;color:#D7FF78">02</span>Investors are ordered by preference match, then by available capital.</li>
+<li style="display:flex;gap:14px;border-top:1px solid #3B4A40;padding-top:14px"><span style="flex:none;font-family:var(--mono);font-size:13px;color:#D7FF78">03</span>Capital is allocated in that order, never beyond an investor's limit or the loan's requirement.</li>
+</ol>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:#B4BAAF">The engine is deterministic and rule-based. It does not optimise returns or pick the best investment. Other investors are shown by reference only.</p>
+</section>
+</div>
+</main>
+<footer style="border-top:1px solid #1C2520;padding:16px clamp(16px,4vw,48px)"><div style="max-width:1280px;margin:0 auto;font-size:12.5px;color:#8C968C">Simulated academic prototype. No real money is invested, and no return is guaranteed.</div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1300}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

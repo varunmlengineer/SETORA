@@ -1,0 +1,490 @@
+{
+  "model_version": "setora-pd-xgb-20261112-ba16b5",
+  "model_type": "xgboost",
+  "trained_at": "2026-11-12T21:54:18+00:00",
+  "dataset": {
+    "name": "H2O.ai loan.csv (cleaned extract of LendingClub public loan statistics)",
+    "url": "https://github.com/h2oai/app-consumer-loan/blob/master/data/loan.csv",
+    "rows": 163987,
+    "columns": [
+      "loan_amnt",
+      "term",
+      "int_rate",
+      "emp_length",
+      "home_ownership",
+      "annual_inc",
+      "purpose",
+      "addr_state",
+      "dti",
+      "delinq_2yrs",
+      "revol_util",
+      "total_acc",
+      "bad_loan",
+      "longest_credit_length",
+      "verification_status"
+    ],
+    "dtypes": {
+      "loan_amnt": "int64",
+      "term": "str",
+      "int_rate": "float64",
+      "emp_length": "float64",
+      "home_ownership": "str",
+      "annual_inc": "float64",
+      "purpose": "str",
+      "addr_state": "str",
+      "dti": "float64",
+      "delinq_2yrs": "float64",
+      "revol_util": "float64",
+      "total_acc": "float64",
+      "bad_loan": "int64",
+      "longest_credit_length": "float64",
+      "verification_status": "str"
+    },
+    "missing_values": {
+      "emp_length": 5804,
+      "annual_inc": 4,
+      "delinq_2yrs": 29,
+      "revol_util": 193,
+      "total_acc": 29,
+      "longest_credit_length": 29
+    },
+    "target_counts": {
+      "0": 133971,
+      "1": 30016
+    },
+    "target_rate": 0.183,
+    "sha256": "ba16b5e37be7aff0063fa68e606a9ae27d12a7be2b6b0171b6bb37a5bece0260",
+    "rows_dropped_no_income": 4
+  },
+  "target": "bad_loan (1 = loan labelled bad in the source extract)",
+  "features": [
+    "loan_to_income",
+    "dti",
+    "term_months",
+    "emp_length_years",
+    "delinq_2yrs",
+    "revol_util",
+    "total_acc",
+    "longest_credit_length",
+    "home_ownership",
+    "purpose"
+  ],
+  "dropped_columns": {
+    "int_rate": "original lender's own risk-based price (circular for Setora's pricing)",
+    "addr_state": "US state of residence; not transferable to the Setora context",
+    "verification_status": "original lender's internal process flag; no Setora equivalent",
+    "loan_amnt": "USD level; used only through the unit-free loan_to_income ratio",
+    "annual_inc": "USD level; used only through the unit-free loan_to_income ratio"
+  },
+  "split": {
+    "strategy": "stratified random split (dataset has no issue date for a temporal split)",
+    "train": 114788,
+    "validation": 24597,
+    "test": 24598,
+    "default_rate": {
+      "train": 0.183,
+      "validation": 0.183,
+      "test": 0.1831
+    }
+  },
+  "class_imbalance": {
+    "train_negatives": 93777,
+    "train_positives": 21011,
+    "handling": "class_weight='balanced' (logistic regression), scale_pos_weight (XGBoost); probabilities recalibrated on validation; threshold chosen on validation for best F1"
+  },
+  "calibration": "Platt-style logistic recalibration on log-odds, fitted on the validation split",
+  "selection_rule": "highest validation ROC-AUC",
+  "results": {
+    "logistic_regression": {
+      "validation": {
+        "roc_auc": 0.6726,
+        "pr_auc": 0.3146,
+        "brier": 0.1406,
+        "log_loss": 0.4472,
+        "threshold": 0.1811,
+        "precision": 0.2767,
+        "recall": 0.6155,
+        "f1": 0.3817,
+        "accuracy": 0.6351,
+        "confusion_matrix": {
+          "tn": 12850,
+          "fp": 7245,
+          "fn": 1731,
+          "tp": 2771
+        },
+        "calibration": [
+          {
+            "bin": 1,
+            "count": 2460,
+            "mean_predicted": 0.0677,
+            "observed_rate": 0.0614
+          },
+          {
+            "bin": 2,
+            "count": 2460,
+            "mean_predicted": 0.094,
+            "observed_rate": 0.0927
+          },
+          {
+            "bin": 3,
+            "count": 2459,
+            "mean_predicted": 0.1132,
+            "observed_rate": 0.1155
+          },
+          {
+            "bin": 4,
+            "count": 2460,
+            "mean_predicted": 0.1317,
+            "observed_rate": 0.1297
+          },
+          {
+            "bin": 5,
+            "count": 2460,
+            "mean_predicted": 0.1503,
+            "observed_rate": 0.152
+          },
+          {
+            "bin": 6,
+            "count": 2459,
+            "mean_predicted": 0.1712,
+            "observed_rate": 0.1684
+          },
+          {
+            "bin": 7,
+            "count": 2460,
+            "mean_predicted": 0.1972,
+            "observed_rate": 0.2098
+          },
+          {
+            "bin": 8,
+            "count": 2459,
+            "mean_predicted": 0.2309,
+            "observed_rate": 0.2395
+          },
+          {
+            "bin": 9,
+            "count": 2460,
+            "mean_predicted": 0.2807,
+            "observed_rate": 0.2813
+          },
+          {
+            "bin": 10,
+            "count": 2460,
+            "mean_predicted": 0.3935,
+            "observed_rate": 0.3801
+          }
+        ]
+      },
+      "test": {
+        "roc_auc": 0.6738,
+        "pr_auc": 0.3172,
+        "brier": 0.1404,
+        "log_loss": 0.4468,
+        "threshold": 0.1811,
+        "precision": 0.2734,
+        "recall": 0.6123,
+        "f1": 0.378,
+        "accuracy": 0.6311,
+        "confusion_matrix": {
+          "tn": 12767,
+          "fp": 7328,
+          "fn": 1746,
+          "tp": 2757
+        },
+        "calibration": [
+          {
+            "bin": 1,
+            "count": 2460,
+            "mean_predicted": 0.0675,
+            "observed_rate": 0.0589
+          },
+          {
+            "bin": 2,
+            "count": 2460,
+            "mean_predicted": 0.0942,
+            "observed_rate": 0.0923
+          },
+          {
+            "bin": 3,
+            "count": 2460,
+            "mean_predicted": 0.1135,
+            "observed_rate": 0.111
+          },
+          {
+            "bin": 4,
+            "count": 2459,
+            "mean_predicted": 0.1315,
+            "observed_rate": 0.137
+          },
+          {
+            "bin": 5,
+            "count": 2460,
+            "mean_predicted": 0.1503,
+            "observed_rate": 0.1581
+          },
+          {
+            "bin": 6,
+            "count": 2460,
+            "mean_predicted": 0.1714,
+            "observed_rate": 0.1707
+          },
+          {
+            "bin": 7,
+            "count": 2459,
+            "mean_predicted": 0.1973,
+            "observed_rate": 0.1932
+          },
+          {
+            "bin": 8,
+            "count": 2460,
+            "mean_predicted": 0.2303,
+            "observed_rate": 0.2309
+          },
+          {
+            "bin": 9,
+            "count": 2460,
+            "mean_predicted": 0.2801,
+            "observed_rate": 0.2902
+          },
+          {
+            "bin": 10,
+            "count": 2460,
+            "mean_predicted": 0.3933,
+            "observed_rate": 0.3882
+          }
+        ]
+      },
+      "test_uncalibrated_brier": 0.2262
+    },
+    "xgboost": {
+      "validation": {
+        "roc_auc": 0.6796,
+        "pr_auc": 0.3185,
+        "brier": 0.1401,
+        "log_loss": 0.4449,
+        "threshold": 0.1855,
+        "precision": 0.2827,
+        "recall": 0.6137,
+        "f1": 0.3871,
+        "accuracy": 0.6442,
+        "confusion_matrix": {
+          "tn": 13083,
+          "fp": 7012,
+          "fn": 1739,
+          "tp": 2763
+        },
+        "calibration": [
+          {
+            "bin": 1,
+            "count": 2460,
+            "mean_predicted": 0.059,
+            "observed_rate": 0.0516
+          },
+          {
+            "bin": 2,
+            "count": 2460,
+            "mean_predicted": 0.0903,
+            "observed_rate": 0.0886
+          },
+          {
+            "bin": 3,
+            "count": 2459,
+            "mean_predicted": 0.1115,
+            "observed_rate": 0.1126
+          },
+          {
+            "bin": 4,
+            "count": 2460,
+            "mean_predicted": 0.1309,
+            "observed_rate": 0.1191
+          },
+          {
+            "bin": 5,
+            "count": 2460,
+            "mean_predicted": 0.1506,
+            "observed_rate": 0.1598
+          },
+          {
+            "bin": 6,
+            "count": 2459,
+            "mean_predicted": 0.1727,
+            "observed_rate": 0.1728
+          },
+          {
+            "bin": 7,
+            "count": 2460,
+            "mean_predicted": 0.1985,
+            "observed_rate": 0.2154
+          },
+          {
+            "bin": 8,
+            "count": 2459,
+            "mean_predicted": 0.2328,
+            "observed_rate": 0.2399
+          },
+          {
+            "bin": 9,
+            "count": 2460,
+            "mean_predicted": 0.2858,
+            "observed_rate": 0.2886
+          },
+          {
+            "bin": 10,
+            "count": 2460,
+            "mean_predicted": 0.398,
+            "observed_rate": 0.3817
+          }
+        ]
+      },
+      "test": {
+        "roc_auc": 0.6801,
+        "pr_auc": 0.3246,
+        "brier": 0.1397,
+        "log_loss": 0.4444,
+        "threshold": 0.1855,
+        "precision": 0.2797,
+        "recall": 0.6094,
+        "f1": 0.3834,
+        "accuracy": 0.6412,
+        "confusion_matrix": {
+          "tn": 13029,
+          "fp": 7066,
+          "fn": 1759,
+          "tp": 2744
+        },
+        "calibration": [
+          {
+            "bin": 1,
+            "count": 2460,
+            "mean_predicted": 0.059,
+            "observed_rate": 0.0602
+          },
+          {
+            "bin": 2,
+            "count": 2460,
+            "mean_predicted": 0.0909,
+            "observed_rate": 0.0886
+          },
+          {
+            "bin": 3,
+            "count": 2460,
+            "mean_predicted": 0.1119,
+            "observed_rate": 0.1037
+          },
+          {
+            "bin": 4,
+            "count": 2459,
+            "mean_predicted": 0.1317,
+            "observed_rate": 0.1399
+          },
+          {
+            "bin": 5,
+            "count": 2460,
+            "mean_predicted": 0.1512,
+            "observed_rate": 0.1451
+          },
+          {
+            "bin": 6,
+            "count": 2460,
+            "mean_predicted": 0.1731,
+            "observed_rate": 0.1756
+          },
+          {
+            "bin": 7,
+            "count": 2459,
+            "mean_predicted": 0.1994,
+            "observed_rate": 0.194
+          },
+          {
+            "bin": 8,
+            "count": 2460,
+            "mean_predicted": 0.2331,
+            "observed_rate": 0.228
+          },
+          {
+            "bin": 9,
+            "count": 2460,
+            "mean_predicted": 0.2858,
+            "observed_rate": 0.2988
+          },
+          {
+            "bin": 10,
+            "count": 2460,
+            "mean_predicted": 0.3982,
+            "observed_rate": 0.3967
+          }
+        ]
+      },
+      "test_uncalibrated_brier": 0.2229
+    }
+  },
+  "xgboost_best_iteration": 594,
+  "global_influence": {
+    "method": "mean |TreeSHAP contribution| (log-odds), XGBoost pred_contribs",
+    "features": [
+      {
+        "feature": "term_months",
+        "share": 0.1681
+      },
+      {
+        "feature": "loan_to_income",
+        "share": 0.1522
+      },
+      {
+        "feature": "revol_util",
+        "share": 0.147
+      },
+      {
+        "feature": "purpose",
+        "share": 0.1456
+      },
+      {
+        "feature": "dti",
+        "share": 0.1181
+      },
+      {
+        "feature": "home_ownership",
+        "share": 0.0821
+      },
+      {
+        "feature": "total_acc",
+        "share": 0.0675
+      },
+      {
+        "feature": "emp_length_years",
+        "share": 0.0435
+      },
+      {
+        "feature": "longest_credit_length",
+        "share": 0.0418
+      },
+      {
+        "feature": "delinq_2yrs",
+        "share": 0.0342
+      }
+    ]
+  },
+  "predicted_pd_distribution_test": {
+    "p01": 0.0387,
+    "p05": 0.0617,
+    "p10": 0.0785,
+    "p25": 0.112,
+    "p50": 0.1614,
+    "p75": 0.2322,
+    "p90": 0.3245,
+    "p95": 0.3841,
+    "p99": 0.4842
+  },
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4"
+  },
+  "limitations": [
+    "Trained on historical US consumer loans; applying it to Indian borrowers is a demonstration, not a validated credit score.",
+    "Only loans that the original lender approved are in the data (selection bias).",
+    "Inputs in Setora are self-declared and unverified.",
+    "Outputs are estimates of default probability, not guarantees of repayment."
+  ]
+}

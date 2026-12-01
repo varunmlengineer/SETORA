@@ -1,0 +1,712 @@
+# MASTER PROJECT GENERATION PROMPT — SETORA
+## Hybrid Algorithmic P2P Credit & Liquidity Engine
+
+You are acting as a senior full-stack engineer, software architect, ML engineer, and UI/UX designer. Your task is to build a complete, runnable academic fintech prototype named **Setora**.
+
+You must implement the project, not merely explain how to build it or generate isolated code snippets.
+
+The project is being developed by a university Computer Science team and will be demonstrated as an academic Software Engineering project. The immediate priority is a working end-to-end application with functional modules, database persistence, integration, basic testing, and a polished interface.
+
+**Do not over-engineer the system. Do not introduce features, infrastructure, or architectural complexity beyond the scope described below.** Build a realistic implementation that a small student team could understand, explain, test, and maintain.
+
+---
+
+# 1. PROJECT OVERVIEW
+
+### Project name: SETORA
+
+**Project title:** Hybrid Algorithmic P2P Credit & Liquidity Engine.
+
+Setora is an academic peer-to-peer lending prototype that connects borrowers seeking loans with investors willing to contribute capital.
+
+The platform uses:
+1. A machine-learning-based credit-risk assessment system.
+2. A rule-based algorithmic loan-matching engine.
+3. A backend-driven loan and funding lifecycle.
+4. A limited blockchain-based audit mechanism.
+5. A web interface for borrowers and investors.
+
+### Core problem
+
+Traditional lending systems can involve opaque risk assessments, limited transparency in capital allocation, and difficulty tracking important financial events.
+
+Setora demonstrates how these problems can be explored through:
+- Data-driven estimates of borrower default risk.
+- Explainable risk grades and indicative interest rates.
+- Fractional allocation of loan requests across multiple investors.
+- Transparent tracking of loan funding.
+- Verifiable audit records for selected business events.
+
+### Important project limitations
+
+This is a **simulated academic lending platform**.
+
+- No real money is transferred.
+- No real investments are made.
+- No actual lending or repayment settlement occurs.
+- Do not integrate payment gateways.
+- Do not claim RBI approval or regulatory compliance.
+- Do not claim production-grade credit scoring.
+- Do not store sensitive personal information on a blockchain.
+- Blockchain is used only for selected audit records.
+- Machine-learning predictions are estimates, not guaranteed assessments of creditworthiness.
+
+Make these limitations visible in the application wherever appropriate.
+
+---
+
+# 2. TECHNOLOGY STACK
+
+Use the following stack. Avoid introducing additional technologies unless absolutely necessary.
+
+### Frontend
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Recharts for charts and visualisations
+
+### Backend
+- Python
+- FastAPI
+- Pydantic
+- SQLAlchemy
+- JWT-based authentication
+
+### Database
+- PostgreSQL
+
+### Machine learning
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- XGBoost
+
+### Blockchain
+- Solidity
+- Hardhat local EVM
+- web3.py
+
+### Testing
+- Pytest
+- FastAPI TestClient
+- Hardhat contract tests
+- Basic frontend testing where practical
+
+Do not introduce microservices, Kafka, Kubernetes, Redis, cloud blockchain infrastructure, complex message brokers, or other unnecessary infrastructure.
+
+Keep the backend modular but within one FastAPI application.
+
+---
+
+# 3. USER ROLES
+
+Implement two primary user roles:
+
+### A. Borrower
+
+A borrower should be able to:
+- Register and log in.
+- Complete a borrower profile.
+- Submit a loan application.
+- View the submitted application.
+- View the risk assessment generated for the application.
+- View the indicative interest rate.
+- Track funding progress.
+- View the final funding status.
+- View the loan's audit history.
+- Record a simulated repayment if the loan has been fully funded.
+- View repayment history.
+
+### B. Investor
+
+An investor should be able to:
+- Register and log in.
+- Complete an investor profile.
+- Specify available investment capital.
+- Browse eligible loan requests.
+- View loan details and risk information.
+- View the indicative interest rate and risk grade.
+- Participate in the algorithmic allocation process.
+- View their allocated amount for each loan.
+- Track available and allocated capital.
+- View their investment history.
+- View relevant audit records.
+
+### Authentication
+
+Implement:
+- Registration.
+- Login.
+- Logout.
+- Secure password hashing.
+- JWT authentication.
+- Role-based access control.
+
+A borrower must not access another borrower's private records. An investor must not access another investor's private records.
+
+Do not create a complicated administrative panel. Basic system configuration and demonstration data can be handled through seed scripts or documented development commands.
+
+---
+
+# 4. BORROWER AND LOAN APPLICATION MODULE
+
+Create a structured loan application form.
+
+Include reasonable fields such as:
+- Requested loan amount.
+- Loan duration.
+- Annual income.
+- Employment status.
+- Employment tenure.
+- Existing debt obligations.
+- Loan purpose.
+- Relevant financial information required by the selected ML dataset.
+
+Use only features that can be mapped consistently to the trained model.
+
+Do not collect unnecessary sensitive information.
+
+### Loan lifecycle
+
+Implement the following basic states:
+
+`SUBMITTED → ASSESSED → AVAILABLE_FOR_MATCHING → PARTIALLY_FUNDED → FULLY_FUNDED`
+
+Additional states may include:
+- REJECTED or INELIGIBLE, if defined by the application's explicit eligibility rules.
+- CANCELLED, if cancellation is implemented.
+
+Do not mark an application as funded until the required amount has actually been allocated and committed in the database.
+
+The borrower should see:
+- Application status.
+- Requested amount.
+- Risk grade.
+- Estimated probability of default.
+- Indicative interest rate.
+- Amount funded.
+- Remaining amount.
+- Funding progress.
+- Investment/allocation breakdown, where appropriate.
+
+---
+
+# 5. MACHINE LEARNING — CREDIT-RISK ASSESSMENT
+
+This is one of the core technical components of Setora.
+
+The purpose of the model is to estimate the probability of borrower default using historical lending data.
+
+### Dataset
+
+Use a publicly available historical lending dataset such as LendingClub, provided the dataset is accessible and its target variable and feature definitions can be established.
+
+Inspect the actual dataset before designing the feature pipeline.
+
+Do not invent dataset statistics, labels, or model results.
+
+### Training pipeline
+
+Implement the following:
+
+1. Load the dataset using Pandas.
+2. Inspect columns, missing values, data types, and target distribution.
+3. Remove unsuitable columns and prevent target leakage.
+4. Handle missing values.
+5. Encode categorical variables.
+6. Scale or transform numerical features where required by the chosen model.
+7. Split the data into training and testing sets appropriately.
+8. Train a Logistic Regression baseline.
+9. Train an XGBoost classifier.
+10. Evaluate and compare the models.
+11. Save the selected model and preprocessing pipeline.
+
+Use a temporal split when the dataset contains meaningful dates and this is appropriate for preventing future-information leakage. Otherwise, use a suitable stratified split.
+
+### Evaluation
+
+Report:
+- Precision.
+- Recall.
+- F1-score.
+- ROC-AUC.
+- Confusion matrix.
+- Probability calibration, where feasible.
+
+Account for class imbalance.
+
+Do not use accuracy alone to claim model quality.
+
+### Prediction pipeline
+
+When a borrower submits a valid loan application:
+
+1. Backend validates the input.
+2. Relevant features are extracted.
+3. Saved preprocessing pipeline transforms the features.
+4. Trained model predicts the probability of default.
+5. Backend receives the probability and model version.
+6. A separate risk-grading component maps the probability to a risk grade.
+7. A separate pricing component calculates an indicative interest rate.
+8. Results are persisted in PostgreSQL.
+
+### Risk grades
+
+Use a documented A–F risk-grade mapping.
+
+Define the thresholds in one central configuration file, not independently in the frontend.
+
+Do not arbitrarily claim that a particular grade is safe or guaranteed to repay.
+
+### Indicative pricing engine
+
+Keep pricing separate from the ML model.
+
+Use a simple, transparent formula:
+
+`Indicative Interest Rate = Base Rate + Risk Premium`
+
+Optionally include a clearly documented liquidity adjustment only if it is needed and can be explained.
+
+All values must be configurable.
+
+Show a basic pricing breakdown in the interface.
+
+The model predicts risk; the pricing engine calculates indicative terms. Do not combine these responsibilities.
+
+### Explainability
+
+Provide a simple explanation of the main factors influencing a prediction.
+
+Use feature importance or SHAP if practical. If SHAP is too expensive or incompatible with the available model, use model feature importance and label it accurately.
+
+Do not describe feature importance as proof of causality.
+
+### Persist the following
+
+For each risk assessment, store:
+- Loan/application reference.
+- Predicted probability of default.
+- Risk grade.
+- Indicative interest rate.
+- Model version.
+- Assessment timestamp.
+
+If the model is unavailable or the prediction is invalid, return a controlled error. Never silently substitute a default probability or interest rate.
+
+---
+
+# 6. ALGORITHMIC LOAN-MATCHING ENGINE
+
+This is the second major algorithmic component.
+
+Implement a **transparent, deterministic, rule-based greedy matching algorithm**.
+
+Do not introduce reinforcement learning, genetic algorithms, complex optimisation solvers, or unnecessary AI-based matching.
+
+### Objective
+
+Distribute a borrower's loan request across one or more eligible investors, respecting their available capital and defined allocation constraints.
+
+Example:
+
+A borrower requests ₹1,00,000.
+
+Three eligible investors have available capital:
+- Investor A: ₹40,000
+- Investor B: ₹35,000
+- Investor C: ₹50,000
+
+The engine can allocate:
+- Investor A: ₹40,000
+- Investor B: ₹35,000
+- Investor C: ₹25,000
+
+Total allocated: ₹1,00,000.
+
+The loan is fully funded.
+
+### Matching rules
+
+The engine must:
+1. Retrieve eligible loan requests.
+2. Retrieve eligible investors and their available capital.
+3. Apply the agreed eligibility and preference rules.
+4. Determine an allocation order using a deterministic rule.
+5. Allocate capital without exceeding investor availability.
+6. Support fractional contributions from multiple investors.
+7. Avoid overfunding a loan.
+8. Avoid allocating the same investor capital more than once.
+9. Handle insufficient capital.
+10. Persist allocations and update funding status.
+
+A simple deterministic order such as investor preference followed by available capital can be used. Document the actual rule implemented.
+
+Do not imply that the engine optimises global returns or guarantees the best investment.
+
+### Important financial correctness
+
+Use integer minor units for money calculations (paise for INR) wherever practical. Avoid floating-point errors in financial allocation.
+
+Database transactions and constraints must protect against concurrent funding requests and over-allocation.
+
+### Matching output
+
+Return:
+- Loan reference.
+- Investor reference.
+- Amount allocated.
+- Total amount funded.
+- Remaining amount.
+- Funding percentage.
+- Funding status.
+- Allocation timestamp.
+
+### UI
+
+Create a visual allocation breakdown showing:
+- Borrower loan requirement.
+- Investors contributing capital.
+- Each investor's contribution.
+- Total funding progress.
+- Remaining amount.
+
+Use a clean diagram or progress visualisation, not a fake technical system console.
+
+---
+
+# 7. SIMULATED REPAYMENT MODULE
+
+Implement a small repayment workflow.
+
+This is not a real payment system.
+
+Once a loan is fully funded:
+- Allow the borrower to record a simulated repayment.
+- Validate the repayment amount.
+- Persist the repayment record.
+- Update the outstanding balance.
+- Track repayment history.
+- Prevent repayment amounts from exceeding the outstanding balance.
+
+Keep the repayment logic simple and transparent.
+
+Do not introduce payment gateways, bank integrations, automated EMI collection, or actual settlement.
+
+---
+
+# 8. BLOCKCHAIN — LIMITED AUDIT TRAIL
+
+Blockchain is a supporting audit component, not the primary business database.
+
+PostgreSQL remains the source of truth.
+
+Use a local Hardhat EVM and a Solidity contract named:
+
+`LoanAuditRegistry.sol`
+
+### Purpose
+
+Record hashes of selected business events so that their integrity can be independently verified.
+
+Do not store borrower PII, investor PII, financial documents, or complete loan records on-chain.
+
+### Only implement these three event types
+
+1. `LoanCreated`
+2. `FundingCompleted`
+3. `RepaymentRecorded`
+
+### Contract events
+
+Use the following event structure:
+
+```solidity
+event LoanCreated(
+    bytes32 indexed eventId,
+    bytes32 indexed loanRef,
+    bytes32 recordHash,
+    uint256 recordedAt
+);
+
+event FundingCompleted(
+    bytes32 indexed eventId,
+    bytes32 indexed loanRef,
+    bytes32 recordHash,
+    uint256 recordedAt
+);
+
+event RepaymentRecorded(
+    bytes32 indexed eventId,
+    bytes32 indexed loanRef,
+    bytes32 recordHash,
+    uint256 recordedAt
+);
+```
+
+### Contract requirements
+
+Implement:
+- Owner-controlled writer authorisation.
+- Grant and revoke writer functions.
+- Writer-only event recording.
+- Nonzero input validation.
+- Duplicate event ID prevention across all three event types.
+- Event emission after successful validation.
+- A view function to check whether an event ID has already been recorded.
+
+Use OpenZeppelin access-control/ownership functionality where appropriate.
+
+### Backend integration
+
+Implement a small Python blockchain adapter using web3.py.
+
+The business workflow should be:
+
+1. Business event is validated and committed to PostgreSQL.
+2. An audit/outbox record is created in the same database transaction.
+3. A background worker processes pending audit records.
+4. Worker submits the corresponding transaction to the local EVM.
+5. Backend waits for or checks the transaction receipt.
+6. Backend verifies successful execution and the expected event.
+7. Only then does the audit record become `CONFIRMED`.
+
+Implement basic retry handling and duplicate-event protection.
+
+Do not create a separate microservice or complex message broker for this.
+
+### Audit statuses
+
+Use:
+- PENDING
+- SUBMITTED
+- CONFIRMED
+- FAILED
+
+If an event is still pending, do not display it as confirmed.
+
+### Frontend audit page
+
+Display:
+- Event type.
+- Loan reference.
+- Event timestamp.
+- Transaction hash.
+- Block number.
+- Record hash.
+- Audit status.
+- Verification result.
+
+Provide a way to inspect an individual audit record.
+
+Clearly state that a successful hash verification establishes integrity against the stored reference; it does not prove that the original business claim or payment was truthful.
+
+---
+
+# 9. DATABASE DESIGN
+
+Use PostgreSQL with SQLAlchemy and database migrations.
+
+Create a reasonably normalised schema.
+
+Suggested tables:
+
+1. Users
+2. BorrowerProfiles
+3. InvestorProfiles
+4. LoanApplications
+5. RiskAssessments
+6. Investments or Allocations
+7. Repayments
+8. AuditEvents / Outbox
+
+Use UUIDs or non-sequential opaque identifiers for public-facing references.
+
+Add:
+- Primary keys.
+- Foreign keys.
+- Appropriate unique constraints.
+- Useful indexes.
+- Timestamps.
+- Status fields.
+- Correct transaction boundaries.
+
+Do not create dozens of unnecessary tables.
+
+Ensure that the matching workflow, funding status updates, and audit outbox creation are transactionally safe.
+
+---
+
+# 10. BACKEND API
+
+Build REST APIs with FastAPI.
+
+Organise code into clear modules such as:
+
+- Authentication.
+- Users and profiles.
+- Borrower applications.
+- Investor operations.
+- Risk assessment.
+- Matching.
+- Funding.
+- Repayments.
+- Audit trail.
+
+Provide appropriate request validation and response schemas.
+
+Suggested API groups:
+
+### Authentication
+- Register.
+- Login.
+- Current user/profile.
+
+### Borrower
+- Create loan application.
+- View own applications.
+- View loan details.
+- View risk assessment.
+- Record simulated repayment.
+- View repayment history.
+
+### Investor
+- Create/update investor profile.
+- Update available capital.
+- View marketplace.
+- View investment history.
+- View allocation details.
+
+### Matching
+- Run matching for an eligible loan or eligible set of loans.
+- View matching results.
+- View funding progress.
+
+Ensure matching cannot be triggered by unauthorised users.
+
+### Audit
+- Retrieve loan audit history.
+- Retrieve a particular audit event.
+- Verify an audit record.
+
+Use consistent response structures and meaningful HTTP status codes.
+
+Add a health-check endpoint.
+
+Generate usable FastAPI Swagger/OpenAPI documentation.
+
+---
+
+# 11. FRONTEND AND VISUAL IDENTITY
+
+This part is extremely important.
+
+The frontend must feel like a carefully designed fintech product, not a generic AI-generated dashboard or cyberpunk trading terminal.
+
+### Design direction: NEO-RETRO-FUTURISM
+
+The desired aesthetic is a thoughtful combination of:
+- Retro-futuristic visual identity.
+- Minimalist editorial design.
+- Modern fintech usability.
+- Geometric forms and subtle technical motifs.
+
+The interface should feel distinctive, sophisticated, calm, and credible.
+
+### Colour palette
+
+Use the following palette consistently:
+
+| Colour | Hex | Purpose |
+|---|---|---|
+| Deep charcoal | `#111613` | Main background |
+| Dark forest | `#1C2520` | Secondary surfaces |
+| Acid lime | `#D7FF78` | Primary accent and CTA |
+| Mint green | `#56D6B0` | Positive states and secondary accent |
+| Warm ivory | `#F4F2EA` | Primary text and light surfaces |
+| Muted orange | `#E8A45E` | Warnings and secondary highlights |
+| Soft red | `#F87171` | Errors and negative states |
+
+Do not use every colour everywhere.
+
+Charcoal and dark forest should dominate. Ivory provides contrast. Acid lime should be used sparingly for primary actions and important highlights.
+
+### Typography
+
+Use:
+- A strong, clean editorial sans-serif for headings.
+- A highly readable sans-serif for body content.
+- A restrained monospace font for actual technical metadata and numerical data.
+
+Use consistent font sizes and weights.
+
+Do not make every label uppercase or monospace.
+
+### Visual elements
+
+Use:
+- Subtle geometric grids.
+- Fine technical lines.
+- Abstract orbital or architectural shapes.
+- Carefully composed asymmetrical layouts.
+- Thin borders.
+- Restrained gradients.
+- Minimal glow, only for meaningful interactive states.
+- Generous spacing and whitespace.
+
+Avoid:
+- Excessive neon glows.
+- Glassmorphism everywhere.
+- Too many floating cards.
+- Decorative terminal logs.
+- Fake hexadecimal IDs.
+- Fake system performance metrics.
+- Arbitrary latency figures.
+- Excessive badges and tiny labels.
+- Generic AI-generated dashboard layouts.
+
+### Landing page — unsigned visitor
+
+Create a public homepage for someone visiting Setora for the first time.
+
+Navigation:
+- Setora logo.
+- Home.
+- How It Works.
+- About.
+- FAQs.
+- Log In.
+- Get Started.
+
+Hero section:
+
+Suggested headline:
+
+**Capital, connected.
+Risk, made transparent.**
+
+Suggested supporting text:
+
+"Setora is an academic peer-to-peer lending prototype connecting borrowers and investors through explainable risk assessment, algorithmic capital allocation, and verifiable audit records."
+
+Primary CTA:
+- Start Investing.
+
+Secondary CTA:
+- Apply for a Loan.
+
+Get Started should lead to a role-selection screen where the user chooses borrower or investor registration.
+
+Hero visual:
+- Abstract neo-retro-futuristic landscape or geometric architectural illustration.
+- Deep charcoal background.
+- Warm ivory and acid-lime details.
+- Subtle orbital geometry and grid elements.
+
+Below the hero, introduce three capabilities:
+
+1. **Explainable Risk Assessment** — data-driven estimates and transparent risk grades.
+2. **Algorithmic Fractional Matching** — distributing loan requests across eligible investors.
+3. **Verifiable Audit

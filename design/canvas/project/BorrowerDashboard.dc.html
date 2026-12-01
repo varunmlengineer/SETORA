@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setora: borrower dashboard</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:#070807;-webkit-font-smoothing:antialiased}
+a{color:#F4F2EA;text-decoration:none}a:hover{color:#D7FF78}
+@media (max-width:900px){
+.s-desk{display:none !important}
+}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column;background:#070807;color:#F4F2EA;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.5">
+<header style="border-bottom:1px solid #1C2520;padding:0 clamp(16px,4vw,48px)">
+<div style="max-width:1280px;margin:0 auto">
+<div style="display:flex;align-items:center;gap:14px;min-height:64px">
+<a href="BorrowerDashboard.dc.html" style="display:flex;align-items:center;min-height:44px"><img src="/_blob/bcfc0cd264330ec07d7db2c24da1fdfb" alt="Setora" width="500" height="100" style="display:block;height:26px;width:auto"></a>
+<span style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:3px 8px;background:#F4F2EA;color:#070807">BORROWER</span>
+<span style="flex:1"></span>
+<span class="s-desk" style="font-size:14px;color:#B4BAAF">Aarav Mehta</span>
+<a href="Main.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14px">Log out</a>
+</div>
+<nav aria-label="Borrower" style="display:flex;gap:28px;overflow-x:auto;white-space:nowrap;font-size:14.5px">
+<a href="BorrowerDashboard.dc.html" style="display:flex;align-items:center;min-height:46px;box-sizing:border-box;border-bottom:2px solid #D7FF78">Dashboard</a>
+<a href="BorrowerApplications.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Applications</a>
+<a href="BorrowerRepayments.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Repayments</a>
+<a href="BorrowerAudit.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Audit trail</a>
+</nav>
+</div>
+</header>
+<main style="flex:1;padding:clamp(24px,3.5vw,48px) clamp(16px,4vw,48px) 64px">
+<div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h1 style="margin:0;font-stretch:125%;font-weight:600;font-size:clamp(28px,2.8vw,40px);line-height:1.05;letter-spacing:-.02em">Dashboard</h1>
+<p style="margin:0;font-size:16px;color:#B4BAAF">Welcome back, Aarav. Here is where your loan stands.</p>
+</div>
+<a href="BorrowerNewApplication.dc.html" style="display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;background:#D7FF78;color:#070807;font-weight:600;font-size:15px;border-radius:12px 0 12px 0;white-space:nowrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>New application</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<section style="flex:1.7 1 520px;min-width:0;box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px">
+<span style="font-size:13.5px;color:#A9B0A6">Active loan <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">LN-7Q4K2M</span></span>
+<span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#56D6B0;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#56D6B0"></span>FULLY FUNDED</span>
+</div>
+<div style="font-family:var(--mono);font-size:clamp(36px,4.2vw,56px);line-height:1;letter-spacing:-.03em">₹1,00,000</div>
+<div style="font-size:14.5px;color:#B4BAAF">24 months · Home improvement · Submitted 02 Aug 2026</div>
+<div style="display:flex;flex-direction:column;gap:9px;margin-top:6px">
+<div aria-hidden="true" style="height:8px;background:#1C2520"><div style="width:100%;height:100%;background:#D7FF78"></div></div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:13.5px;color:#B4BAAF"><span><span style="font-family:var(--mono);color:#F4F2EA">₹1,00,000</span> of ₹1,00,000 funded</span><span>3 investors · 100%</span></div>
+</div>
+<div style="margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:12px">
+<a href="BorrowerLoan.dc.html" style="display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;background:#F4F2EA;color:#070807;font-weight:600;font-size:15px;border-radius:12px 0 12px 0;white-space:nowrap">View loan<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="BorrowerRepayments.dc.html" style="display:inline-flex;align-items:center;min-height:46px;box-sizing:border-box;padding:0 20px;border:1px solid #6B766C;font-weight:500;font-size:15px;border-radius:12px 0 12px 0;white-space:nowrap">Record repayment</a>
+</div>
+</section>
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div style="flex:1;box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:18px 0 18px 0;padding:18px 22px;display:flex;align-items:center;gap:18px">
+<span style="flex:none;display:flex;align-items:center;justify-content:center;width:56px;height:56px;background:#D7FF78;color:#070807;font-stretch:125%;font-weight:600;font-size:28px">B</span>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13.5px;color:#A9B0A6">Risk grade</span><span style="font-size:14.5px">Estimated probability of default <span style="font-family:var(--mono)">7.4%</span></span></div>
+</div>
+<div style="flex:1;box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:18px 0 18px 0;padding:18px 22px;display:flex;flex-direction:column;justify-content:center;gap:2px">
+<span style="font-size:13.5px;color:#A9B0A6">Indicative interest rate</span>
+<span style="font-family:var(--mono);font-size:28px;line-height:1.2">12.50%</span>
+<span style="font-size:13.5px;color:#B4BAAF">Base rate 8.00% + risk premium 4.50%</span>
+</div>
+<div style="flex:1;box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:18px 0 18px 0;padding:18px 22px;display:flex;flex-direction:column;justify-content:center;gap:2px">
+<span style="font-size:13.5px;color:#A9B0A6">Outstanding balance</span>
+<span style="font-family:var(--mono);font-size:28px;line-height:1.2">₹95,000</span>
+<span style="font-size:13.5px;color:#B4BAAF">₹30,000 repaid of ₹1,25,000</span>
+</div>
+</div>
+</div>
+<section style="box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:26px">
+<h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Loan lifecycle</h2>
+<ol style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:24px 0">
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#56D6B0"></span><span style="font-weight:500">Submitted</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">02 Aug 2026, 10:14</span></li>
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#56D6B0"></span><span style="font-weight:500">Assessed</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">02 Aug 2026, 10:14</span></li>
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#56D6B0"></span><span style="font-weight:500">Available for matching</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">02 Aug 2026, 10:15</span></li>
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#56D6B0"></span><span style="font-weight:500">Partially funded</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">03 Aug 2026, 14:02</span></li>
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#D7FF78"></span><span style="font-weight:600;color:#D7FF78">Fully funded</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">04 Aug 2026, 16:31</span></li>
+</ol>
+</section>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:16px">
+<section style="box-sizing:border-box;min-width:0;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px"><h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Other applications</h2><a href="BorrowerApplications.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14px;color:#D7FF78">All applications →</a></div>
+<a href="BorrowerApplications.dc.html" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:14px 0;border-top:1px solid #232D27"><span style="display:flex;flex-direction:column"><span style="font-family:var(--mono);font-size:14px">LN-3H9T6X</span><span style="font-size:13.5px;color:#B4BAAF">₹60,000 · 12 months · 75% funded</span></span><span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;white-space:nowrap"><span style="box-sizing:border-box;width:7px;height:7px;border-radius:50%;border:1px solid #F4F2EA"></span>PARTIALLY FUNDED</span></a>
+<a href="BorrowerApplications.dc.html" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:14px 0;border-top:1px solid #232D27"><span style="display:flex;flex-direction:column"><span style="font-family:var(--mono);font-size:14px">LN-9B2V8D</span><span style="font-size:13.5px;color:#B4BAAF">₹40,000 · 12 months · Assessment pending</span></span><span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;white-space:nowrap"><span style="box-sizing:border-box;width:7px;height:7px;border-radius:50%;border:1px solid #F4F2EA"></span>SUBMITTED</span></a>
+</section>
+<section style="box-sizing:border-box;min-width:0;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px"><h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Recent audit records</h2><a href="BorrowerAudit.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14px;color:#D7FF78">Audit trail →</a></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:14px 0;border-top:1px solid #232D27"><span style="display:flex;flex-direction:column"><span style="font-size:14.5px">LoanCreated <span style="font-family:var(--mono);font-size:13px;color:#B4BAAF">LN-9B2V8D</span></span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">13 Nov 2026, 08:47</span></span><span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#E8A45E;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#E8A45E"></span>PENDING</span></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:14px 0;border-top:1px solid #232D27"><span style="display:flex;flex-direction:column"><span style="font-size:14.5px">RepaymentRecorded <span style="font-family:var(--mono);font-size:13px;color:#B4BAAF">LN-7Q4K2M</span></span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">12 Nov 2026, 09:12</span></span><span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#E8A45E;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#E8A45E"></span>SUBMITTED</span></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:14px 0;border-top:1px solid #232D27"><span style="display:flex;flex-direction:column"><span style="font-size:14.5px">FundingCompleted <span style="font-family:var(--mono);font-size:13px;color:#B4BAAF">LN-7Q4K2M</span></span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">04 Aug 2026, 16:32</span></span><span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#56D6B0;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#56D6B0"></span>CONFIRMED</span></div>
+</section>
+</div>
+</div>
+</main>
+<footer style="border-top:1px solid #1C2520;padding:16px clamp(16px,4vw,48px)"><div style="max-width:1280px;margin:0 auto;font-size:12.5px;color:#8C968C">Simulated academic prototype. No real money is transferred, and risk estimates are not guarantees of repayment.</div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

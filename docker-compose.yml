@@ -1,0 +1,28 @@
+# PostgreSQL for Setora: the app database and the test database, nothing else.
+#
+#   docker compose up -d        start it (data is kept in the setora-pgdata volume)
+#   docker compose down         stop it
+#   docker compose down -v      stop it and delete the data
+#
+# The credentials match DATABASE_URL and TEST_DATABASE_URL in .env.example. They are
+# local development values and the port is bound to 127.0.0.1 only.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: setora
+      POSTGRES_PASSWORD: setora
+      POSTGRES_DB: setora
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - setora-pgdata:/var/lib/postgresql/data
+      - ./scripts/db/init-test-db.sql:/docker-entrypoint-initdb.d/init-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U setora -d setora"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  setora-pgdata:

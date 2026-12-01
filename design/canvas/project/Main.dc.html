@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setora landing page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#070807;-webkit-font-smoothing:antialiased}
+a{color:#F4F2EA;text-decoration:none}a:hover{color:#D7FF78}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+@media (max-width:1240px){
+.s-wide{display:none !important}
+}
+@media (max-width:1080px){
+.s-desk{display:none !important}
+.s-mob{display:block !important}
+}
+</style>
+</helmet>
+<div id="top" style="background: #070807; color: #F4F2EA; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.5; overflow: hidden">
+
+<header style="position: relative; z-index: 3; border-bottom: 1px solid #1C2520; padding: 0 clamp(20px, 5.5vw, 80px)">
+<div style="max-width: 1280px; margin: 0 auto; min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; align-items: center; gap: 18px">
+<a href="#top" style="display: flex; align-items: center; min-height: 44px">
+<img src="/_blob/bcfc0cd264330ec07d7db2c24da1fdfb" alt="Setora" width="500" height="100" style="display: block; height: clamp(26px, 2.4vw, 34px); width: auto">
+</a>
+<span class="s-wide" style="display: flex; align-items: center; gap: 18px">
+<span style="width: 1px; height: 30px; background: #D7FF78"></span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px; line-height: 1.5; letter-spacing: 0.16em; color: #A9B0A6">ALGORITHMIC<br>P2P FINANCE</span>
+</span>
+</div>
+<nav class="s-desk" aria-label="Primary" style="display: flex; align-items: center; gap: clamp(18px, 2.4vw, 36px); font-size: 15px; white-space: nowrap">
+<a href="#top" style="display: flex; align-items: center; min-height: 44px; box-sizing: border-box; border-bottom: 1px solid #D7FF78; border-top: 1px solid transparent">Home</a>
+<a href="#how-it-works" style="display: flex; align-items: center; min-height: 44px">How It Works</a>
+<a href="#borrowers" style="display: flex; align-items: center; min-height: 44px">For Borrowers</a>
+<a href="#investors" style="display: flex; align-items: center; min-height: 44px">For Investors</a>
+<a href="#about" style="display: flex; align-items: center; min-height: 44px">About</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 12px">
+<a class="s-desk" href="#get-started" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 15px; white-space: nowrap">Log In</a>
+<a href="#get-started" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #D7FF78; color: #070807; font-weight: 600; font-size: 15px; border-radius: 12px 0 12px 0; white-space: nowrap">Get Started</a>
+<details class="s-mob" style="display: none">
+<summary aria-label="Menu" style="width: 44px; height: 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1px solid #3B4A40; border-radius: 12px 0 12px 0; color: #F4F2EA">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
+</summary>
+<nav aria-label="Menu" style="position: absolute; left: 0; right: 0; top: 100%; background: #070807; border-top: 1px solid #1C2520; border-bottom: 1px solid #1C2520; padding: 4px clamp(20px, 5.5vw, 80px) 16px; display: flex; flex-direction: column; font-size: 17px">
+<a href="#top" style="display: flex; align-items: center; min-height: 52px; border-bottom: 1px solid #1C2520">Home</a>
+<a href="#how-it-works" style="display: flex; align-items: center; min-height: 52px; border-bottom: 1px solid #1C2520">How It Works</a>
+<a href="#borrowers" style="display: flex; align-items: center; min-height: 52px; border-bottom: 1px solid #1C2520">For Borrowers</a>
+<a href="#investors" style="display: flex; align-items: center; min-height: 52px; border-bottom: 1px solid #1C2520">For Investors</a>
+<a href="#about" style="display: flex; align-items: center; min-height: 52px; border-bottom: 1px solid #1C2520">About</a>
+<a href="#get-started" style="display: flex; align-items: center; min-height: 52px">Log In</a>
+</nav>
+</details>
+</div>
+</div>
+</header>
+
+<section style="position: relative; border-bottom: 1px solid #1C2520">
+<div style="box-sizing: border-box; padding-left: max(clamp(20px, 5.5vw, 80px), (100vw - 1280px) / 2); display: flex; flex-wrap: wrap; align-items: stretch">
+<div style="flex: 1 1 520px; max-width: 640px; box-sizing: border-box; padding: clamp(48px, 6vw, 88px) 24px clamp(48px, 6vw, 88px) 0; display: flex; flex-direction: column; align-items: flex-start">
+<p style="margin: 0; display: flex; align-items: center; gap: 14px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; line-height: 1.5; letter-spacing: 0.14em; color: #A9B0A6">
+<span style="flex: none; width: 28px; height: 1px; background: #D7FF78"></span>
+<span>AN ALGORITHMIC APPROACH TO PEER-TO-PEER FINANCE</span>
+</p>
+<h1 style="margin: clamp(22px, 2.2vw, 32px) 0 0; font-stretch: 125%; font-weight: 600; font-size: clamp(42px, 5.6vw, 82px); line-height: 0.98; letter-spacing: -0.02em; color: #F4F2EA">Capital,<br>connected.<br><span style="color: #D7FF78">Risk, made<br>transparent.</span></h1>
+<p style="margin: clamp(24px, 2.4vw, 36px) 0 0; max-width: 31em; font-size: clamp(16px, 1.25vw, 18px); line-height: 1.6; color: #B4BAAF">Setora brings borrowers and investors together through data-driven risk assessment, intelligent capital allocation, and verifiable audit records.</p>
+<div style="margin-top: clamp(28px, 2.8vw, 40px); display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#get-started" style="display: inline-flex; align-items: center; gap: 12px; min-height: 56px; padding: 0 26px; background: #D7FF78; color: #070807; font-weight: 600; font-size: 16px; border-radius: 14px 0 14px 0; white-space: nowrap">Explore as an Investor<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="#get-started" style="display: inline-flex; align-items: center; min-height: 56px; box-sizing: border-box; padding: 0 26px; border: 1px solid #6B766C; color: #F4F2EA; font-weight: 500; font-size: 16px; border-radius: 14px 0 14px 0; white-space: nowrap">Apply for a Loan</a>
+</div>
+<a href="#how-it-works" style="margin-top: 24px; display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: #F4F2EA; text-decoration: underline; text-decoration-color: #56655A; text-underline-offset: 6px">Discover how Setora works →</a>
+</div>
+<div style="flex: 1.4 1 480px; min-width: 0; display: flex; align-items: flex-end; justify-content: flex-end">
+<img src="/_blob/2776fd587a9d75a01b55f58a75d58d5d" alt="A beacon tower stands before a pale planet. Points on an orbit around it connect to the beacon, and a lime road leads toward its base." width="840" height="930" style="display: block; width: 100%; max-width: 780px; height: auto; max-height: 820px; object-fit: contain; object-position: right bottom">
+</div>
+</div>
+</section>
+
+<div style="background: #F4F2EA; color: #070807; padding: 0 clamp(20px, 5.5vw, 80px)">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; min-height: 56px; padding: 14px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.14em">
+<span>SIMULATED LENDING / ACADEMIC PROTOTYPE</span>
+<span style="flex: 1 1 40px; height: 1px; background: #070807; opacity: 0.4"></span>
+<span>NO REAL MONEY IS TRANSFERRED</span>
+</div>
+</div>
+
+<section style="padding: clamp(72px, 9.5vw, 144px) clamp(20px, 5.5vw, 80px)">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 72px)">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; display: flex; align-items: center; gap: 14px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.5; color: #A9B0A6">
+<span style="flex: none; width: 28px; height: 1px; background: #D7FF78"></span>
+<span>A clearer way to connect capital and opportunity.</span>
+</p>
+<h2 style="margin: 0; max-width: 15em; font-stretch: 125%; font-weight: 600; font-size: clamp(34px, 5.4vw, 80px); line-height: 1; letter-spacing: -0.02em">Finance should be easier to understand.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: 40px clamp(32px, 4vw, 64px); align-items: start; border-top: 1px solid #232D27; padding-top: clamp(32px, 4vw, 56px)">
+<div role="img" aria-label="Two overlapping circles, one for borrowing and one for investing" style="display: flex; align-items: center; max-width: 340px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: 0.1em; color: #F4F2EA">
+<div style="flex: none; width: 54%; aspect-ratio: 1; box-sizing: border-box; border: 1px solid #F4F2EA; border-radius: 50%; display: flex; align-items: center; justify-content: flex-start; padding-left: 9%">BORROWING</div>
+<div style="flex: none; width: 54%; aspect-ratio: 1; box-sizing: border-box; margin-left: -8%; border: 1px solid #D7FF78; border-radius: 50%; background: rgba(215, 255, 120, 0.08); display: flex; align-items: center; justify-content: flex-end; padding-right: 9%; color: #D7FF78">INVESTING</div>
+</div>
+<p style="margin: 0; font-size: clamp(17px, 1.35vw, 19.5px); line-height: 1.6; color: #F4F2EA">Borrowing and investing are two sides of the same financial relationship. Yet risk assessment, capital allocation, and transaction records can often feel disconnected.</p>
+<p style="margin: 0; font-size: clamp(17px, 1.35vw, 19.5px); line-height: 1.6; color: #B4BAAF">Setora explores a more connected approach: bringing together data-driven risk estimation, algorithmic matching, and transparent audit records within one platform.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #111613; border-top: 1px solid #1C2520; border-bottom: 1px solid #1C2520; padding: clamp(72px, 9vw, 128px) clamp(20px, 5.5vw, 80px)">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(40px, 5vw, 72px)">
+<h2 style="margin: 0; font-stretch: 125%; font-weight: 600; font-size: clamp(32px, 4.4vw, 64px); line-height: 1; letter-spacing: -0.02em">Three ideas.<br>One connected system.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 48px clamp(28px, 3.5vw, 56px)">
+<article style="border-top: 1px solid #3B4A40; padding-top: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="flex: none; display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; box-sizing: border-box; border: 1px solid #D7FF78; border-radius: 50%; color: #D7FF78"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3.5 17a8.5 8.5 0 0117 0M12 17l4.5-6"></path><circle cx="12" cy="17" r="1.25" fill="currentColor"></circle></svg></span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #A9B0A6">01 / Insight</span>
+</div>
+<h3 style="margin: 0; min-height: clamp(0px, (100vw - 1000px) * 99, 2.2em); font-stretch: 125%; font-weight: 600; font-size: clamp(22px, 2vw, 28px); line-height: 1.1">Understand the risk.</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">Machine-learning-based risk assessment estimates the probability of default using historical lending data. Risk grades and indicative pricing make the assessment easier to interpret.</p>
+<p style="margin: auto 0 0; padding-top: 4px; display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #F4F2EA"><span style="flex: none; width: 6px; height: 6px; background: #D7FF78"></span>Data-informed. Clearly presented.</p>
+</article>
+<article style="border-top: 1px solid #3B4A40; padding-top: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="flex: none; display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; box-sizing: border-box; border: 1px solid #D7FF78; border-radius: 50%; color: #D7FF78"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6.5 12H12M12 12l5.5-6M12 12h5.5M12 12l5.5 6"></path><circle cx="4.5" cy="12" r="2"></circle><circle cx="19" cy="5" r="1.5" fill="currentColor"></circle><circle cx="19.5" cy="12" r="1.5" fill="currentColor"></circle><circle cx="19" cy="19" r="1.5" fill="currentColor"></circle></svg></span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #A9B0A6">02 / Allocation</span>
+</div>
+<h3 style="margin: 0; min-height: clamp(0px, (100vw - 1000px) * 99, 2.2em); font-stretch: 125%; font-weight: 600; font-size: clamp(22px, 2vw, 28px); line-height: 1.1">Connect capital intelligently.</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">Our rule-based matching engine distributes loan requests across eligible investors, supporting fractional allocations while respecting available capital.</p>
+<p style="margin: auto 0 0; padding-top: 4px; display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #F4F2EA"><span style="flex: none; width: 6px; height: 6px; background: #D7FF78"></span>Structured allocation. Transparent logic.</p>
+</article>
+<article style="border-top: 1px solid #3B4A40; padding-top: 28px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="flex: none; display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; box-sizing: border-box; border: 1px solid #D7FF78; border-radius: 50%; color: #D7FF78"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"></path><path d="M8.5 12.2l2.4 2.4 4.6-5"></path></svg></span>
+<span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #A9B0A6">03 / Verification</span>
+</div>
+<h3 style="margin: 0; min-height: clamp(0px, (100vw - 1000px) * 99, 2.2em); font-stretch: 125%; font-weight: 600; font-size: clamp(22px, 2vw, 28px); line-height: 1.1">Keep a verifiable record.</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">Selected loan lifecycle events are recorded through a blockchain-based audit mechanism, providing a way to verify the integrity of recorded event data.</p>
+<p style="margin: auto 0 0; padding-top: 4px; display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #F4F2EA"><span style="flex: none; width: 6px; height: 6px; background: #D7FF78"></span>Recorded. Traceable. Verifiable.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="how-it-works" style="padding: clamp(72px, 9vw, 128px) clamp(20px, 5.5vw, 80px)">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(48px, 6vw, 88px)">
+<h2 style="margin: 0; font-stretch: 125%; font-weight: 600; font-size: clamp(32px, 4.4vw, 64px); line-height: 1; letter-spacing: -0.02em">From application to allocation.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 48px 0">
+<div style="border-top: 1px solid #3B4A40; padding-right: clamp(20px, 2.5vw, 40px); display: flex; flex-direction: column; align-items: flex-start">
+<span style="width: 13px; height: 13px; margin-top: -7px; border-radius: 50%; background: #D7FF78"></span>
+<span style="margin-top: 28px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #D7FF78">Step 01</span>
+<h3 style="margin: 10px 0 0; font-stretch: 125%; font-weight: 600; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.1">Apply</h3>
+<p style="margin: 14px 0 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">Borrowers submit a loan application with the relevant financial information.</p>
+</div>
+<div style="border-top: 1px solid #3B4A40; padding-right: clamp(20px, 2.5vw, 40px); display: flex; flex-direction: column; align-items: flex-start">
+<span style="width: 13px; height: 13px; margin-top: -7px; border-radius: 50%; background: #D7FF78"></span>
+<span style="margin-top: 28px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #D7FF78">Step 02</span>
+<h3 style="margin: 10px 0 0; font-stretch: 125%; font-weight: 600; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.1">Assess</h3>
+<p style="margin: 14px 0 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">The system estimates default risk and generates an indicative risk grade and interest rate.</p>
+</div>
+<div style="border-top: 1px solid #3B4A40; padding-right: clamp(20px, 2.5vw, 40px); display: flex; flex-direction: column; align-items: flex-start">
+<span style="width: 13px; height: 13px; margin-top: -7px; border-radius: 50%; background: #D7FF78"></span>
+<span style="margin-top: 28px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #D7FF78">Step 03</span>
+<h3 style="margin: 10px 0 0; font-stretch: 125%; font-weight: 600; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.1">Match</h3>
+<p style="margin: 14px 0 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">Eligible investor capital is allocated across loan requests using a deterministic matching algorithm.</p>
+</div>
+<div style="border-top: 1px solid #3B4A40; padding-right: clamp(20px, 2.5vw, 40px); display: flex; flex-direction: column; align-items: flex-start">
+<span style="width: 13px; height: 13px; margin-top: -7px; border-radius: 50%; background: #D7FF78"></span>
+<span style="margin-top: 28px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #D7FF78">Step 04</span>
+<h3 style="margin: 10px 0 0; font-stretch: 125%; font-weight: 600; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.1">Track</h3>
+<p style="margin: 14px 0 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">Funding progress and selected lifecycle events can be inspected through the platform's audit records.</p>
+</div>
+</div>
+<p style="margin: 0; display: flex; align-items: center; gap: 14px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.5; color: #A9B0A6">
+<span style="flex: none; width: 28px; height: 1px; background: #D7FF78"></span>
+<span>Every allocation has a reason.</span>
+</p>
+</div>
+</section>
+
+<section style="padding: 0 clamp(20px, 5.5vw, 80px) clamp(72px, 9vw, 128px)">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; background: #D7FF78; color: #070807; border-radius: clamp(44px, 9vw, 128px) 0 clamp(44px, 9vw, 128px) 0; padding: clamp(44px, 6.5vw, 96px) clamp(28px, 6.5vw, 96px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr)); gap: 40px clamp(40px, 6vw, 96px); align-items: start">
+<div style="display: flex; flex-direction: column; gap: clamp(32px, 4vw, 56px)">
+<h2 style="margin: 0; font-stretch: 125%; font-weight: 600; font-size: clamp(27px, 3.2vw, 46px); line-height: 1.04; letter-spacing: -0.02em">Every point<br>has a story.<br>Every connection<br>has a purpose.</h2>
+<svg viewBox="0 0 420 152" fill="none" aria-hidden="true" style="display: block; width: 100%; max-width: 420px; height: auto"><path d="M14 112L86 44L158 104L232 30L300 96L376 52L408 128L300 96L214 138L158 104M86 44L232 30L376 52M14 112L158 104" stroke="#070807" stroke-width="1.25" stroke-linejoin="round"></path><circle cx="14" cy="112" r="4.5" fill="#070807"></circle><circle cx="86" cy="44" r="4.5" fill="#070807"></circle><circle cx="158" cy="104" r="4.5" fill="#070807"></circle><circle cx="232" cy="30" r="4.5" fill="#070807"></circle><circle cx="300" cy="96" r="4.5" fill="#070807"></circle><circle cx="376" cy="52" r="4.5" fill="#070807"></circle><circle cx="408" cy="128" r="4.5" fill="#070807"></circle><circle cx="214" cy="138" r="4.5" fill="#070807"></circle><circle cx="232" cy="30" r="11.5" stroke="#070807" stroke-width="1.25"></circle></svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px; font-size: clamp(17px, 1.35vw, 19px); line-height: 1.55; color: #10140C">
+<p style="margin: 0">A borrower has an ambition. An investor has capital. Between them lies an opportunity waiting to take shape.</p>
+<p style="margin: 0">We believe finance is fundamentally about connections — connecting those who seek capital with those who have it, through decisions that can be understood and records that can be verified.</p>
+<p style="margin: 0">Inspired by the idea of independent points forming a greater network, Setora brings together risk intelligence, algorithmic allocation, and transparency.</p>
+<p style="margin: 0">Because progress is not simply about moving capital.</p>
+<p style="margin: 8px 0 0; font-stretch: 125%; font-weight: 600; font-size: clamp(20px, 1.9vw, 27px); line-height: 1.15; color: #070807">It's about connecting it with purpose.</p>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 clamp(20px, 5.5vw, 80px) clamp(72px, 9vw, 128px)">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px">
+<article id="borrowers" style="box-sizing: border-box; background: #111613; border: 1px solid #232D27; border-radius: 40px 0 40px 0; padding: clamp(28px, 4vw, 56px); display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<div style="align-self: stretch; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #A9B0A6">For borrowers</span>
+<svg width="50" height="45" viewBox="88 123 786 712" fill="none" aria-hidden="true" style="flex: none"><path fill="#D7FF78" opacity="0.24" d="M90 405C180 320 290 195 345 158C375 138 405 125 445 125L832 125C790 170 740 230 700 262C668 288 640 300 595 300L345 300C280 300 200 318 90 405Z"></path><path fill="#D7FF78" opacity="0.24" d="M92 407L255 407C320 407 370 425 425 468L585 597L370 597C310 597 270 567 235 535L92 407Z"></path><path fill="#F4F2EA" d="M475 378L622 378C690 378 730 395 775 435L815 472C860 512 870 565 835 612L690 776C655 815 615 832 555 832L120 832C190 772 280 690 320 672C340 663 365 660 400 660L690 660C740 658 775 645 797 626L475 378Z"></path></svg>
+</div>
+<h3 style="margin: 0; max-width: 12em; font-stretch: 125%; font-weight: 600; font-size: clamp(26px, 2.9vw, 42px); line-height: 1.05; letter-spacing: -0.01em">Your next step deserves clarity.</h3>
+<p style="margin: 0; max-width: 34em; font-size: 17px; line-height: 1.6; color: #B4BAAF">Explore a structured loan application experience with transparent risk assessment and clear visibility into funding progress.</p>
+<ul style="align-self: stretch; list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; font-size: 16px">
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #F4F2EA"></span>Structured loan application</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #F4F2EA"></span>Risk assessment overview</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #F4F2EA"></span>Indicative interest rate</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #F4F2EA"></span>Funding progress tracking</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27; border-bottom: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #F4F2EA"></span>Loan audit history</li>
+</ul>
+<a href="#get-started" style="margin-top: 8px; display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 24px; background: #F4F2EA; color: #070807; font-weight: 600; font-size: 16px; border-radius: 14px 0 14px 0; white-space: nowrap">Explore Borrowing<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</article>
+<article id="investors" style="box-sizing: border-box; background: #111613; border: 1px solid #232D27; border-radius: 40px 0 40px 0; padding: clamp(28px, 4vw, 56px); display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<div style="align-self: stretch; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #A9B0A6">For investors</span>
+<svg width="50" height="45" viewBox="88 123 786 712" fill="none" aria-hidden="true" style="flex: none"><path fill="#D7FF78" d="M90 405C180 320 290 195 345 158C375 138 405 125 445 125L832 125C790 170 740 230 700 262C668 288 640 300 595 300L345 300C280 300 200 318 90 405Z"></path><path fill="#D7FF78" d="M92 407L255 407C320 407 370 425 425 468L585 597L370 597C310 597 270 567 235 535L92 407Z"></path><path fill="#F4F2EA" opacity="0.24" d="M475 378L622 378C690 378 730 395 775 435L815 472C860 512 870 565 835 612L690 776C655 815 615 832 555 832L120 832C190 772 280 690 320 672C340 663 365 660 400 660L690 660C740 658 775 645 797 626L475 378Z"></path></svg>
+</div>
+<h3 style="margin: 0; max-width: 12em; font-stretch: 125%; font-weight: 600; font-size: clamp(26px, 2.9vw, 42px); line-height: 1.05; letter-spacing: -0.01em">Put your capital to work, with insight.</h3>
+<p style="margin: 0; max-width: 34em; font-size: 17px; line-height: 1.6; color: #B4BAAF">Explore available loan requests, understand their risk assessments, and see how the matching engine distributes investor capital.</p>
+<ul style="align-self: stretch; list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; font-size: 16px">
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #D7FF78"></span>Loan marketplace</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #D7FF78"></span>Risk information</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #D7FF78"></span>Indicative interest rates</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #D7FF78"></span>Fractional capital allocation</li>
+<li style="display: flex; align-items: center; gap: 14px; padding: 14px 0; border-top: 1px solid #232D27; border-bottom: 1px solid #232D27"><span style="flex: none; width: 8px; height: 8px; background: #D7FF78"></span>Investment and funding history</li>
+</ul>
+<a href="#get-started" style="margin-top: 8px; display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 24px; background: #D7FF78; color: #070807; font-weight: 600; font-size: 16px; border-radius: 14px 0 14px 0; white-space: nowrap">Explore Investing<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</article>
+</div>
+<p style="margin: 0; display: flex; align-items: flex-start; gap: 12px; max-width: 54em; font-size: 14.5px; line-height: 1.6; color: #B4BAAF"><span style="flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: #E8A45E"></span><span>These are simulated academic investment workflows. They do not involve real-money investments or guaranteed returns.</span></p>
+</div>
+</section>
+
+<section id="about" style="background: #F4F2EA; color: #070807; padding: clamp(72px, 9.5vw, 144px) clamp(20px, 5.5vw, 80px)">
+<div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 48px clamp(40px, 6vw, 96px); align-items: start">
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<span style="font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #3B443D">About Setora</span>
+<h2 style="margin: 20px 0 0; font-stretch: 125%; font-weight: 600; font-size: clamp(40px, 5.8vw, 84px); line-height: 0.98; letter-spacing: -0.02em">Not another<br>black box.</h2>
+<div aria-hidden="true" style="margin-top: clamp(36px, 4.5vw, 64px); display: flex; align-items: center; gap: 18px">
+<span style="flex: none; width: 96px; height: 96px; background: #070807"></span>
+<svg width="52" height="24" viewBox="0 0 52 24" fill="none" stroke="#070807" stroke-width="1.5" style="flex: none"><path d="M0 12h49M41 5l8 7-8 7"></path></svg>
+<span style="flex: none; width: 96px; height: 96px; box-sizing: border-box; border: 1.5px solid #070807; display: flex; align-items: center; justify-content: center">
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#070807" stroke-width="1.5"><path d="M12 46L32 14L52 46Z"></path><circle cx="12" cy="46" r="5" fill="#070807"></circle><circle cx="32" cy="14" r="5" fill="#D7FF78"></circle><circle cx="52" cy="46" r="5" fill="#070807"></circle></svg>
+</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 22px; font-size: clamp(17px, 1.35vw, 19.5px); line-height: 1.6; color: #1E2620">
+<p style="margin: 0; color: #070807; font-weight: 500">Setora is built around a simple idea: financial decisions should be understandable.</p>
+<p style="margin: 0">By combining machine-learning-based risk estimation, transparent allocation rules, and verifiable audit records, the platform demonstrates how technology can make the lending process more structured and explainable.</p>
+<p style="margin: 0">We believe that better financial systems begin with clearer decisions.</p>
+<p style="margin: 18px 0 0; border-top: 1.5px solid #070807; padding-top: 26px; font-stretch: 125%; font-weight: 600; font-size: clamp(20px, 2vw, 28px); line-height: 1.15; color: #070807">Clarity is not an extra feature.<br>It is the foundation.</p>
+</div>
+</div>
+</section>
+
+<section id="faq" style="padding: clamp(72px, 9vw, 128px) clamp(20px, 5.5vw, 80px)">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px clamp(40px, 6vw, 96px)">
+<h2 style="flex: 1 1 260px; margin: 0; font-stretch: 125%; font-weight: 600; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.02; letter-spacing: -0.02em">Frequently asked questions</h2>
+<div style="flex: 2.6 1 520px; min-width: 0; display: flex; flex-direction: column">
+<div style="border-top: 1px solid #3B4A40; padding: 26px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 10px 40px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35">What is Setora?</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">Setora is an academic peer-to-peer lending prototype that connects simulated borrowers and investors through risk assessment, algorithmic matching, and audit records.</p>
+</div>
+<div style="border-top: 1px solid #232D27; padding: 26px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 10px 40px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35">How does Setora assess risk?</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">It uses a machine-learning model trained on historical lending data to estimate the probability of default. The estimate is mapped to a risk grade and used to calculate an indicative interest rate.</p>
+</div>
+<div style="border-top: 1px solid #232D27; padding: 26px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 10px 40px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35">How does the matching engine work?</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">A deterministic rule-based algorithm distributes available investor capital across eligible loan requests while respecting allocation constraints.</p>
+</div>
+<div style="border-top: 1px solid #232D27; padding: 26px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 10px 40px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35">Does Setora involve real money?</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">No. The current platform is an academic demonstration. It does not process actual payments or real investments.</p>
+</div>
+<div style="border-top: 1px solid #232D27; padding: 26px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 10px 40px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35">Why does Setora use blockchain?</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">A limited blockchain audit mechanism records hashes of selected loan lifecycle events to help verify the integrity of recorded event data.</p>
+</div>
+<div style="border-top: 1px solid #232D27; border-bottom: 1px solid #232D27; padding: 26px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 10px 40px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35">Are the risk grades guarantees?</h3>
+<p style="margin: 0; font-size: 16.5px; line-height: 1.6; color: #B4BAAF">No. They are estimates generated by a model and should not be interpreted as guarantees of repayment or investment performance.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="get-started" style="border-top: 1px solid #1C2520; padding: clamp(72px, 9.5vw, 144px) clamp(20px, 5.5vw, 80px)">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(28px, 3.5vw, 48px)">
+<div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: clamp(28px, 3.5vw, 48px)">
+<h2 style="margin: 0; max-width: 11em; font-stretch: 125%; font-weight: 600; font-size: clamp(38px, 6.6vw, 100px); line-height: 0.96; letter-spacing: -0.025em">Find your place in the network.</h2>
+<p style="margin: 0; max-width: 36em; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.6; color: #B4BAAF">Whether you're exploring a borrowing opportunity or looking to understand how capital can be allocated, start with Setora.</p>
+</div>
+<svg class="s-desk" viewBox="0 0 300 300" fill="none" aria-hidden="true" style="display: block; flex: none; width: clamp(200px, 21vw, 300px); height: auto"><circle cx="150" cy="150" r="140" stroke="#3B4A40" stroke-width="1" stroke-dasharray="2 6"></circle><circle cx="150" cy="150" r="104" stroke="#D7FF78" stroke-width="1.25"></circle><circle cx="150" cy="150" r="58" stroke="#3B4A40" stroke-width="1"></circle><path d="M150 150L248.9 182.1M150 150L139.1 253.4M150 150L50 178.7M150 150L91.8 63.8" stroke="#D7FF78" stroke-width="1" opacity="0.7"></path><path d="M150 150L202 72.9" stroke="#F4F2EA" stroke-width="1" stroke-dasharray="3 5" opacity="0.7"></path><path d="M248.9 182.1L224.2 268.7L139.1 253.4M50 178.7L18.4 102.1L91.8 63.8M248.9 182.1L279.8 97.6" stroke="#F4F2EA" stroke-width="0.8" opacity="0.4"></path><circle cx="248.9" cy="182.1" r="5.5" fill="#D7FF78"></circle><circle cx="139.1" cy="253.4" r="5.5" fill="#D7FF78"></circle><circle cx="50" cy="178.7" r="5.5" fill="#D7FF78"></circle><circle cx="91.8" cy="63.8" r="5.5" fill="#D7FF78"></circle><circle cx="224.2" cy="268.7" r="3.2" fill="#F4F2EA"></circle><circle cx="18.4" cy="102.1" r="3.2" fill="#F4F2EA"></circle><circle cx="279.8" cy="97.6" r="3.2" fill="#F4F2EA"></circle><circle cx="150" cy="150" r="14" stroke="#F4F2EA" stroke-width="1" opacity="0.45"></circle><circle cx="150" cy="150" r="7" fill="#F4F2EA"></circle><circle cx="208.2" cy="63.8" r="11" stroke="#D7FF78" stroke-width="1.5" stroke-dasharray="3 4"></circle><path d="M208.2 59.3v9M203.7 63.8h9" stroke="#D7FF78" stroke-width="1.5" stroke-linecap="round"></path></svg>
+</div>
+<div style="margin-top: 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 16px">
+<a href="#top" style="box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: clamp(84px, 8vw, 120px); padding: 0 clamp(24px, 3vw, 44px); background: #F4F2EA; color: #070807; font-stretch: 125%; font-weight: 600; font-size: clamp(20px, 2.1vw, 30px); line-height: 1.1; border-radius: 32px 0 32px 0">I'm Here to Borrow<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="#top" style="box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: clamp(84px, 8vw, 120px); padding: 0 clamp(24px, 3vw, 44px); background: #D7FF78; color: #070807; font-stretch: 125%; font-weight: 600; font-size: clamp(20px, 2.1vw, 30px); line-height: 1.1; border-radius: 32px 0 32px 0">I'm Here to Invest<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #1C2520; padding: clamp(48px, 6vw, 80px) clamp(20px, 5.5vw, 80px) 32px">
+<div style="max-width: 1280px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 4vw, 56px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px clamp(40px, 6vw, 96px)">
+<div style="flex: 1 1 300px; display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
+<img src="/_blob/bcfc0cd264330ec07d7db2c24da1fdfb" alt="Setora" width="500" height="100" style="display: block; height: 34px; width: auto">
+<p style="margin: 0; font-stretch: 125%; font-weight: 600; font-size: 20px; line-height: 1.2; color: #F4F2EA">Capital, connected.<br>Risk, made transparent.</p>
+</div>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 32px clamp(40px, 6vw, 96px); font-size: 15.5px">
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<span style="margin-bottom: 6px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #8C968C">Explore</span>
+<a href="#top" style="display: flex; align-items: center; min-height: 44px">Home</a>
+<a href="#about" style="display: flex; align-items: center; min-height: 44px">About</a>
+<a href="#how-it-works" style="display: flex; align-items: center; min-height: 44px">How It Works</a>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<span style="margin-bottom: 6px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; color: #8C968C">Get started</span>
+<a href="#get-started" style="display: flex; align-items: center; min-height: 44px">Borrower registration</a>
+<a href="#get-started" style="display: flex; align-items: center; min-height: 44px">Investor registration</a>
+<a href="#get-started" style="display: flex; align-items: center; min-height: 44px">Log In</a>
+</div>
+</nav>
+</div>
+<div style="border-top: 1px solid #232D27; padding-top: 28px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 12px 40px">
+<span style="display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; line-height: 1.75; color: #E8A45E"><span style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #E8A45E"></span>Disclaimer</span>
+<p style="flex: 1 1 480px; margin: 0; max-width: 62em; font-size: 14.5px; line-height: 1.6; color: #B4BAAF">Setora is an academic research and demonstration prototype. All loan applications, risk estimates, interest rates, allocations and funding activities are simulated. The platform does not facilitate actual lending, investment, payments or financial settlement. Risk estimates are not guarantees of repayment.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-family: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; color: #8C968C">
+<span>Hybrid Algorithmic P2P Credit &amp; Liquidity Engine</span>
+<span>Academic prototype</span>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

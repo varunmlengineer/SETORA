@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setora: loan marketplace</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:#070807;-webkit-font-smoothing:antialiased}
+a{color:#F4F2EA;text-decoration:none}a:hover{color:#D7FF78}
+@media (max-width:900px){
+.s-desk{display:none !important}
+}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column;background:#070807;color:#F4F2EA;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.5">
+<header style="border-bottom:1px solid #1C2520;padding:0 clamp(16px,4vw,48px)">
+<div style="max-width:1280px;margin:0 auto">
+<div style="display:flex;align-items:center;gap:14px;min-height:64px">
+<a href="InvestorDashboard.dc.html" style="display:flex;align-items:center;min-height:44px"><img src="/_blob/bcfc0cd264330ec07d7db2c24da1fdfb" alt="Setora" width="500" height="100" style="display:block;height:26px;width:auto"></a>
+<span style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:3px 8px;background:#D7FF78;color:#070807">INVESTOR</span>
+<span style="flex:1"></span>
+<span class="s-desk" style="font-size:14px;color:#B4BAAF">Priya Nair</span>
+<a href="Main.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14px">Log out</a>
+</div>
+<nav aria-label="Investor" style="display:flex;gap:28px;overflow-x:auto;white-space:nowrap;font-size:14.5px">
+<a href="InvestorDashboard.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Dashboard</a>
+<a href="InvestorMarketplace.dc.html" style="display:flex;align-items:center;min-height:46px;box-sizing:border-box;border-bottom:2px solid #D7FF78">Marketplace</a>
+<a href="InvestorAllocations.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Allocations</a>
+<a href="InvestorHistory.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">History</a>
+<a href="InvestorAudit.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Audit trail</a>
+</nav>
+</div>
+</header>
+<main style="flex:1;padding:clamp(24px,3.5vw,48px) clamp(16px,4vw,48px) 64px">
+<div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<h1 style="margin:0;font-stretch:125%;font-weight:600;font-size:clamp(28px,2.8vw,40px);line-height:1.05;letter-spacing:-.02em">Marketplace</h1>
+<p style="margin:0;font-size:16px;color:#B4BAAF">Loan requests that have been assessed and are open for matching.</p>
+</div>
+<a href="InvestorAllocations.dc.html" style="display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;background:#D7FF78;color:#070807;font-weight:600;font-size:15px;border-radius:12px 0 12px 0;white-space:nowrap">Run matching<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<section style="box-sizing:border-box;border:1px solid #232D27;border-radius:18px 0 18px 0;padding:18px 22px;display:flex;flex-direction:column;gap:12px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 32px;font-size:14px">
+<span style="font-size:13.5px;color:#A9B0A6">Your matching preferences</span>
+<span style="color:#B4BAAF">Available <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">₹40,000</span></span>
+<span style="color:#B4BAAF">Maximum per loan <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">₹40,000</span></span>
+<span style="color:#B4BAAF">Grades <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">A B C D</span></span>
+<span style="color:#B4BAAF">Duration <span style="margin-left:6px;color:#F4F2EA">Any</span></span>
+<a href="InvestorProfile.dc.html" style="display:flex;align-items:center;min-height:44px;color:#D7FF78">Edit</a>
+</div>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:#B4BAAF">Allocation order: investors whose preferences match come first, then those with more available capital. The same inputs always give the same result.</p>
+</section>
+<div style="display:flex;flex-wrap:wrap;align-items:flex-start;gap:16px">
+<div style="flex:1.45 1 520px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<a href="#loan" aria-current="true" style="box-sizing:border-box;background:#111613;border:1px solid #D7FF78;border-radius:18px 0 18px 0;padding:20px 22px;display:flex;flex-direction:column;gap:14px">
+<span style="display:flex;align-items:center;gap:16px"><span style="flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;background:#D7FF78;color:#070807;font-stretch:125%;font-weight:600;font-size:22px">A</span><span style="flex:1;min-width:0;display:flex;flex-direction:column"><span style="font-family:var(--mono);font-size:14px">LN-5K8W1R</span><span style="font-size:13.5px;color:#B4BAAF">Education · 36 months</span></span><span style="display:flex;flex-direction:column;align-items:flex-end"><span style="font-family:var(--mono);font-size:21px;line-height:1.25">₹2,00,000</span><span style="font-size:13px;color:#A9B0A6">requested</span></span></span>
+<span style="display:flex;flex-wrap:wrap;gap:4px 28px;font-size:13.5px;color:#B4BAAF"><span>Default probability <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">2.1%</span></span><span>Indicative rate <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">10.00%</span></span></span>
+<span style="display:flex;align-items:center;gap:14px"><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"></span><span style="font-family:var(--mono);font-size:13px;color:#B4BAAF;white-space:nowrap">₹0 of ₹2,00,000</span></span>
+</a>
+<a href="#loan" style="box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:18px 0 18px 0;padding:20px 22px;display:flex;flex-direction:column;gap:14px">
+<span style="display:flex;align-items:center;gap:16px"><span style="flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;background:#D7FF78;color:#070807;font-stretch:125%;font-weight:600;font-size:22px">C</span><span style="flex:1;min-width:0;display:flex;flex-direction:column"><span style="font-family:var(--mono);font-size:14px">LN-3H9T6X</span><span style="font-size:13.5px;color:#B4BAAF">Debt consolidation · 12 months · You hold ₹20,000</span></span><span style="display:flex;flex-direction:column;align-items:flex-end"><span style="font-family:var(--mono);font-size:21px;line-height:1.25">₹60,000</span><span style="font-size:13px;color:#A9B0A6">requested</span></span></span>
+<span style="display:flex;flex-wrap:wrap;gap:4px 28px;font-size:13.5px;color:#B4BAAF"><span>Default probability <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">12.8%</span></span><span>Indicative rate <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">15.00%</span></span></span>
+<span style="display:flex;align-items:center;gap:14px"><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"><span style="display:block;width:75%;height:100%;background:#D7FF78"></span></span><span style="font-family:var(--mono);font-size:13px;color:#B4BAAF;white-space:nowrap">₹45,000 of ₹60,000</span></span>
+</a>
+<a href="#loan" style="box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:18px 0 18px 0;padding:20px 22px;display:flex;flex-direction:column;gap:14px">
+<span style="display:flex;align-items:center;gap:16px"><span style="flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;background:#D7FF78;color:#070807;font-stretch:125%;font-weight:600;font-size:22px">D</span><span style="flex:1;min-width:0;display:flex;flex-direction:column"><span style="font-family:var(--mono);font-size:14px">LN-2M6P4J</span><span style="font-size:13.5px;color:#B4BAAF">Medical · 24 months</span></span><span style="display:flex;flex-direction:column;align-items:flex-end"><span style="font-family:var(--mono);font-size:21px;line-height:1.25">₹80,000</span><span style="font-size:13px;color:#A9B0A6">requested</span></span></span>
+<span style="display:flex;flex-wrap:wrap;gap:4px 28px;font-size:13.5px;color:#B4BAAF"><span>Default probability <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">19.5%</span></span><span>Indicative rate <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">18.00%</span></span></span>
+<span style="display:flex;align-items:center;gap:14px"><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"><span style="display:block;width:30%;height:100%;background:#D7FF78"></span></span><span style="font-family:var(--mono);font-size:13px;color:#B4BAAF;white-space:nowrap">₹24,000 of ₹80,000</span></span>
+</a>
+<a href="#loan" style="box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:18px 0 18px 0;padding:20px 22px;display:flex;flex-direction:column;gap:14px">
+<span style="display:flex;align-items:center;gap:16px"><span style="flex:none;display:flex;align-items:center;justify-content:center;width:46px;height:46px;background:#D7FF78;color:#070807;font-stretch:125%;font-weight:600;font-size:22px">B</span><span style="flex:1;min-width:0;display:flex;flex-direction:column"><span style="font-family:var(--mono);font-size:14px">LN-8C1N7Z</span><span style="font-size:13.5px;color:#B4BAAF">Home improvement · 12 months</span></span><span style="display:flex;flex-direction:column;align-items:flex-end"><span style="font-family:var(--mono);font-size:21px;line-height:1.25">₹50,000</span><span style="font-size:13px;color:#A9B0A6">requested</span></span></span>
+<span style="display:flex;flex-wrap:wrap;gap:4px 28px;font-size:13.5px;color:#B4BAAF"><span>Default probability <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">6.9%</span></span><span>Indicative rate <span style="margin-left:6px;font-family:var(--mono);color:#F4F2EA">12.50%</span></span></span>
+<span style="display:flex;align-items:center;gap:14px"><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"></span><span style="font-family:var(--mono);font-size:13px;color:#B4BAAF;white-space:nowrap">₹0 of ₹50,000</span></span>
+</a>
+</div>
+<section id="loan" style="flex:1 1 380px;min-width:0;box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;flex-direction:column;gap:4px">
+<span style="font-size:13.5px;color:#A9B0A6">Loan request</span>
+<h2 style="margin:0;font-stretch:125%;font-weight:600;font-size:26px;line-height:1.1">LN-5K8W1R</h2>
+<span style="font-size:14.5px;color:#B4BAAF"><span style="font-family:var(--mono);color:#F4F2EA">₹2,00,000</span> · 36 months · Education</span>
+</div>
+<div style="border-top:1px solid #232D27;padding-top:18px;display:flex;flex-direction:column;gap:14px">
+<div role="img" aria-label="Risk grade A on a scale from A to F" style="display:flex;gap:6px;font-stretch:125%;font-weight:600;font-size:16px">
+<span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;background:#D7FF78;color:#070807">A</span>
+<span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">B</span>
+<span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">C</span>
+<span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">D</span>
+<span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">E</span>
+<span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">F</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px"><span style="font-size:13.5px;color:#A9B0A6">Estimated probability of default</span><span style="font-family:var(--mono);font-size:28px;line-height:1.15">2.1%</span></div>
+<span style="font-size:13px;color:#A9B0A6">Model <span style="font-family:var(--mono)">xgb-1.0.0</span> · Assessed <span style="font-family:var(--mono)">10 Nov 2026, 17:26</span></span>
+</div>
+<div style="display:flex;flex-direction:column;font-size:14.5px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-top:1px solid #232D27"><span style="color:#B4BAAF">Base rate</span><span style="font-family:var(--mono)">8.00%</span></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-top:1px solid #232D27"><span style="color:#B4BAAF">+ Risk premium for grade A</span><span style="font-family:var(--mono)">2.00%</span></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0 0;border-top:1px solid #F4F2EA"><span style="font-weight:600">Indicative interest rate</span><span style="font-family:var(--mono);font-size:24px;line-height:1.15;color:#D7FF78">10.00%</span></div>
+</div>
+<div style="border-top:1px solid #232D27;padding-top:18px;display:flex;flex-direction:column;gap:11px;font-size:13.5px">
+<span style="color:#A9B0A6">Model feature importance</span>
+<div style="display:flex;align-items:center;gap:12px"><span style="flex:0 0 46%">Debt-to-income ratio</span><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"><span style="display:block;width:100%;height:100%;background:#D7FF78"></span></span><span style="font-family:var(--mono);color:#B4BAAF">0.31</span></div>
+<div style="display:flex;align-items:center;gap:12px"><span style="flex:0 0 46%">Annual income</span><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"><span style="display:block;width:77%;height:100%;background:#D7FF78"></span></span><span style="font-family:var(--mono);color:#B4BAAF">0.24</span></div>
+<div style="display:flex;align-items:center;gap:12px"><span style="flex:0 0 46%">Loan amount</span><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"><span style="display:block;width:58%;height:100%;background:#D7FF78"></span></span><span style="font-family:var(--mono);color:#B4BAAF">0.18</span></div>
+<div style="display:flex;align-items:center;gap:12px"><span style="flex:0 0 46%">Employment tenure</span><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"><span style="display:block;width:48%;height:100%;background:#D7FF78"></span></span><span style="font-family:var(--mono);color:#B4BAAF">0.15</span></div>
+<div style="display:flex;align-items:center;gap:12px"><span style="flex:0 0 46%">Loan duration</span><span aria-hidden="true" style="flex:1;height:6px;background:#1C2520"><span style="display:block;width:39%;height:100%;background:#D7FF78"></span></span><span style="font-family:var(--mono);color:#B4BAAF">0.12</span></div>
+</div>
+<div style="box-sizing:border-box;border:1px solid #3B4A40;padding:16px 18px;display:flex;flex-direction:column;gap:4px">
+<span style="font-size:13.5px;color:#A9B0A6">Your eligible amount</span>
+<span style="font-family:var(--mono);font-size:22px">Up to ₹40,000</span>
+<span style="font-size:13.5px;line-height:1.55;color:#B4BAAF">Limited by your available capital and your maximum per loan. The final amount is set by the matching run.</span>
+</div>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:#B4BAAF">Grades and rates are model-based estimates. They are not guarantees of repayment or of investment performance.</p>
+</section>
+</div>
+</div>
+</main>
+<footer style="border-top:1px solid #1C2520;padding:16px clamp(16px,4vw,48px)"><div style="max-width:1280px;margin:0 auto;font-size:12.5px;color:#8C968C">Simulated academic prototype. No real money is invested, and no return is guaranteed.</div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

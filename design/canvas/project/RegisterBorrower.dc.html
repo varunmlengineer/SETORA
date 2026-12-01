@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setora: borrower registration</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:#070807;-webkit-font-smoothing:antialiased}
+a{color:#F4F2EA;text-decoration:none}a:hover{color:#D7FF78}
+input::placeholder{color:#7F8A80}
+input:focus{outline:2px solid #D7FF78;outline-offset:1px}
+@media (max-width:900px){
+.s-desk{display:none !important}
+}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-wrap:wrap;background:#070807;color:#F4F2EA;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:16px;line-height:1.5">
+<div style="flex:1 1 480px;min-width:0;box-sizing:border-box;display:flex;flex-direction:column;padding:0 clamp(20px,5.5vw,80px) 40px">
+<div style="min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<a href="Main.dc.html" style="display:flex;align-items:center;min-height:44px"><img src="/_blob/bcfc0cd264330ec07d7db2c24da1fdfb" alt="Setora home" width="500" height="100" style="display:block;height:28px;width:auto"></a>
+<a href="Register.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14.5px;color:#B4BAAF">← Change role</a>
+</div>
+<div style="flex:1;display:flex;align-items:center;padding:24px 0">
+<div style="width:100%;max-width:470px;display:flex;flex-direction:column;gap:18px">
+<span style="align-self:flex-start;font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:3px 8px;background:#F4F2EA;color:#070807">BORROWER</span>
+<h1 style="margin:0;font-stretch:125%;font-weight:600;font-size:clamp(30px,3vw,42px);line-height:1.02;letter-spacing:-.02em">Create your account</h1>
+<div style="display:flex;flex-direction:column;gap:7px;margin-top:6px">
+<label for="rb-name" style="font-size:13.5px;color:#B4BAAF">Full name</label>
+<input id="rb-name" type="text" placeholder="Your full name" style="box-sizing:border-box;width:100%;height:48px;padding:0 14px;background:#111613;border:1px solid #3B4A40;border-radius:0;color:#F4F2EA;font:inherit;font-size:15.5px">
+</div>
+<div style="display:flex;flex-direction:column;gap:7px">
+<label for="rb-email" style="font-size:13.5px;color:#B4BAAF">Email</label>
+<input id="rb-email" type="email" placeholder="you@example.com" style="box-sizing:border-box;width:100%;height:48px;padding:0 14px;background:#111613;border:1px solid #3B4A40;border-radius:0;color:#F4F2EA;font:inherit;font-size:15.5px">
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:18px 14px">
+<div style="display:flex;flex-direction:column;gap:7px">
+<label for="rb-pass" style="font-size:13.5px;color:#B4BAAF">Password</label>
+<input id="rb-pass" type="password" placeholder="At least 8 characters" style="box-sizing:border-box;width:100%;height:48px;padding:0 14px;background:#111613;border:1px solid #3B4A40;border-radius:0;color:#F4F2EA;font:inherit;font-size:15.5px">
+</div>
+<div style="display:flex;flex-direction:column;gap:7px">
+<label for="rb-pass2" style="font-size:13.5px;color:#B4BAAF">Confirm password</label>
+<input id="rb-pass2" type="password" placeholder="Repeat password" style="box-sizing:border-box;width:100%;height:48px;padding:0 14px;background:#111613;border:1px solid #3B4A40;border-radius:0;color:#F4F2EA;font:inherit;font-size:15.5px">
+</div>
+</div>
+<label style="display:flex;align-items:flex-start;gap:12px;min-height:44px;font-size:14.5px;line-height:1.5;color:#B4BAAF">
+<input type="checkbox" style="flex:none;width:20px;height:20px;margin:1px 0 0;accent-color:#D7FF78">
+<span>I agree to the terms and the privacy notice. Required to create an account.</span>
+</label>
+<a href="BorrowerProfile.dc.html" style="display:flex;align-items:center;justify-content:center;gap:12px;min-height:54px;background:#D7FF78;color:#070807;font-weight:600;font-size:16px;border-radius:14px 0 14px 0">Create Borrower Account<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<p style="margin:0;font-size:14.5px;color:#B4BAAF">Already have an account? <a href="Login.dc.html" style="text-decoration:underline;text-decoration-color:#56655A;text-underline-offset:5px">Log In</a></p>
+</div>
+</div>
+</div>
+<aside class="s-desk" style="flex:1 1 440px;box-sizing:border-box;background:#F4F2EA;color:#070807;padding:clamp(40px,5vw,72px);display:flex;flex-direction:column;justify-content:space-between;gap:40px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px">
+<span style="font-family:var(--mono);font-size:12.5px;color:#3B443D">For borrowers</span>
+<svg width="56" height="51" viewBox="88 123 786 712" fill="none" aria-hidden="true" style="flex:none"><path fill="#070807" opacity="0.18" d="M90 405C180 320 290 195 345 158C375 138 405 125 445 125L832 125C790 170 740 230 700 262C668 288 640 300 595 300L345 300C280 300 200 318 90 405Z"></path><path fill="#070807" opacity="0.18" d="M92 407L255 407C320 407 370 425 425 468L585 597L370 597C310 597 270 567 235 535L92 407Z"></path><path fill="#070807" d="M475 378L622 378C690 378 730 395 775 435L815 472C860 512 870 565 835 612L690 776C655 815 615 832 555 832L120 832C190 772 280 690 320 672C340 663 365 660 400 660L690 660C740 658 775 645 797 626L475 378Z"></path></svg>
+</div>
+<div style="display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;max-width:11em;font-stretch:125%;font-weight:600;font-size:clamp(30px,3.2vw,46px);line-height:1.02;letter-spacing:-.02em">Your next step deserves clarity.</h2>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;font-size:16.5px">
+<li style="display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid #CFCBBE"><span style="flex:none;width:8px;height:8px;background:#070807"></span>Structured loan application</li>
+<li style="display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid #CFCBBE"><span style="flex:none;width:8px;height:8px;background:#070807"></span>Risk assessment overview</li>
+<li style="display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid #CFCBBE"><span style="flex:none;width:8px;height:8px;background:#070807"></span>Indicative interest rate</li>
+<li style="display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid #CFCBBE"><span style="flex:none;width:8px;height:8px;background:#070807"></span>Funding progress tracking</li>
+<li style="display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid #CFCBBE;border-bottom:1px solid #CFCBBE"><span style="flex:none;width:8px;height:8px;background:#070807"></span>Loan audit history</li>
+</ul>
+</div>
+<p style="margin:0;font-size:14px;line-height:1.6;color:#3B443D">A simulated academic workflow. No real-money lending takes place, and risk estimates are not guarantees.</p>
+</aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

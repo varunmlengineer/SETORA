@@ -1,0 +1,23 @@
+# Secrets and local configuration
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/.next/
+frontend/tsconfig.tsbuildinfo
+
+# Hardhat build output and local deployment record (recreated by `npm run deploy`)
+blockchain/artifacts/
+blockchain/cache/
+blockchain/deployments/
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/

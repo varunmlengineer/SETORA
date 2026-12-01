@@ -1,0 +1,549 @@
+# SETORA — BRAND, PUBLIC LANDING PAGE AND AUTHENTICATION SPECIFICATION
+
+Extend the existing Setora project with a complete public-facing landing page, a distinctive brand identity, and fully functional authentication and registration workflows.
+
+Do not change the project's previously defined technical scope, colour palette, architecture, or core functionality.
+
+The objective is to make Setora feel like a thoughtfully designed, sophisticated neo-retro-futuristic fintech platform.
+
+---
+
+## 1. BRAND IDENTITY AND PHILOSOPHY
+
+Brand name: SETORA
+
+Project title: Hybrid Algorithmic P2P Credit & Liquidity Engine.
+
+Setora represents the connection between capital, opportunity, and calculated trust.
+
+The brand should communicate three ideas:
+
+- Capital should be connected intelligently.
+- Risk should be assessed transparently.
+- Financial allocation should be explainable.
+
+The tone should be:
+- Intelligent.
+- Confident.
+- Minimal.
+- Thoughtful.
+- Trustworthy.
+- Forward-looking.
+
+Avoid generic corporate language, exaggerated financial promises, excessive technical jargon, and artificial AI-sounding copy.
+
+### Primary brand slogan
+
+**Capital, connected. Risk, made transparent.**
+
+Use this as the primary landing-page slogan.
+
+### Alternative brand slogans
+
+Use these selectively in different sections of the website:
+
+1. "Where capital finds its course."
+2. "A clearer way to connect capital and opportunity."
+3. "Better connections. Smarter allocation."
+4. "Bridging opportunity through intelligent capital."
+5. "Finance, with fewer black boxes."
+6. "Every allocation has a reason."
+7. "Built on insight. Connected by capital."
+8. "The future of lending is transparent."
+9. "Capital moves better when decisions make sense."
+10. "From opportunity to allocation."
+
+Do not display all slogans simultaneously. Choose one primary slogan and use one or two supporting phrases across the page.
+
+---
+
+## 2. PUBLIC LANDING PAGE — UNAUTHENTICATED VISITORS
+
+The landing page must be accessible without requiring registration or login.
+
+It should introduce Setora, explain its purpose, and direct visitors towards either borrower or investor registration.
+
+### Navigation bar
+
+Left:
+- SETORA logo.
+- Small descriptor: "ALGORITHMIC P2P FINANCE".
+
+Centre:
+- Home
+- How It Works
+- For Borrowers
+- For Investors
+- About
+
+Right:
+- Log In
+- Get Started
+
+The navigation should be clean and restrained.
+
+The Get Started button should use the acid-lime accent.
+
+The navbar may remain sticky when scrolling, but avoid excessive animations.
+
+---
+
+## 3. HERO SECTION
+
+Use this exact primary copy:
+
+Eyebrow:
+"AN ALGORITHMIC APPROACH TO PEER-TO-PEER FINANCE"
+
+Main heading:
+
+"Capital, connected.
+Risk, made transparent."
+
+Supporting paragraph:
+
+"Setora brings borrowers and investors together through data-driven risk assessment, intelligent capital allocation, and verifiable audit records."
+
+Primary CTA:
+"Explore as an Investor"
+
+Secondary CTA:
+"Apply for a Loan"
+
+A smaller text link:
+"Discover how Setora works →"
+
+The primary CTA should lead to investor registration or login. The secondary CTA should lead to borrower registration or login.
+
+### Hero visual direction
+
+Create a distinctive abstract visual representing a loan request being connected to multiple capital sources.
+
+Visual concept:
+- One central borrower node.
+- Multiple investor nodes.
+- Fine connecting lines.
+- Geometric orbital elements.
+- Subtle grid structure.
+- Acid-lime and mint-green highlights.
+- Deep charcoal background.
+
+The visual should feel like a sophisticated architectural illustration, not a generic AI-generated finance dashboard.
+
+Avoid fake real-time transaction data, invented financial figures, and fake system metrics.
+
+---
+
+## 4. INTRODUCTORY BRAND STATEMENT
+
+Section heading:
+
+"Finance should be easier to understand."
+
+Content:
+
+"Borrowing and investing are two sides of the same financial relationship. Yet risk assessment, capital allocation, and transaction records can often feel disconnected.
+
+Setora explores a more connected approach: bringing together data-driven risk estimation, algorithmic matching, and transparent audit records within one platform."
+
+Keep the paragraph concise and editorial.
+
+Use a visually interesting layout with generous spacing.
+
+---
+
+## 5. THREE CORE PILLARS
+
+Heading:
+
+"Three ideas. One connected system."
+
+### Pillar 1 — Insight
+
+Title:
+"Understand the risk."
+
+Description:
+
+"Machine-learning-based risk assessment estimates the probability of default using historical lending data. Risk grades and indicative pricing make the assessment easier to interpret."
+
+Small supporting phrase:
+"Data-informed. Clearly presented."
+
+### Pillar 2 — Allocation
+
+Title:
+"Connect capital intelligently."
+
+Description:
+
+"Our rule-based matching engine distributes loan requests across eligible investors, supporting fractional allocations while respecting available capital."
+
+Small supporting phrase:
+"Structured allocation. Transparent logic."
+
+### Pillar 3 — Verification
+
+Title:
+"Keep a verifiable record."
+
+Description:
+
+"Selected loan lifecycle events are recorded through a blockchain-based audit mechanism, providing a way to verify the integrity of recorded event data."
+
+Small supporting phrase:
+"Recorded. Traceable. Verifiable."
+
+Do not claim blockchain proves that an actual payment or financial claim is truthful.
+
+---
+
+## 6. HOW SETORA WORKS
+
+Heading:
+
+"From application to allocation."
+
+Show a clean four-stage horizontal or vertical workflow.
+
+### Step 01 — Apply
+
+"Borrowers submit a loan application with the relevant financial information."
+
+### Step 02 — Assess
+
+"The system estimates default risk and generates an indicative risk grade and interest rate."
+
+### Step 03 — Match
+
+"Eligible investor capital is allocated across loan requests using a deterministic matching algorithm."
+
+### Step 04 — Track
+
+"Funding progress and selected lifecycle events can be inspected through the platform's audit records."
+
+Use connected geometric illustrations or simple icons.
+
+Do not turn this section into a dense technical architecture diagram.
+
+---
+
+## 7. SEPARATE BORROWER AND INVESTOR SECTIONS
+
+### For borrowers
+
+Heading:
+
+"Your next step deserves clarity."
+
+Description:
+
+"Explore a structured loan application experience with transparent risk assessment and clear visibility into funding progress."
+
+CTA:
+"Explore Borrowing"
+
+Features:
+- Structured loan application.
+- Risk assessment overview.
+- Indicative interest rate.
+- Funding progress tracking.
+- Loan audit history.
+
+### For investors
+
+Heading:
+
+"Put your capital to work, with insight."
+
+Description:
+
+"Explore available loan requests, understand their risk assessments, and see how the matching engine distributes investor capital."
+
+CTA:
+"Explore Investing"
+
+Features:
+- Loan marketplace.
+- Risk information.
+- Indicative interest rates.
+- Fractional capital allocation.
+- Investment and funding history.
+
+Include a clear disclaimer that these are simulated academic investment workflows and do not involve real-money investments or guaranteed returns.
+
+---
+
+## 8. BRAND PHILOSOPHY / ABOUT SECTION
+
+Heading:
+
+"Not another black box."
+
+Content:
+
+"Setora is built around a simple idea: financial decisions should be understandable.
+
+By combining machine-learning-based risk estimation, transparent allocation rules, and verifiable audit records, the platform demonstrates how technology can make the lending process more structured and explainable.
+
+We believe that better financial systems begin with clearer decisions."
+
+Optional closing phrase:
+
+"Clarity is not an extra feature. It is the foundation."
+
+---
+
+## 9. FAQ SECTION
+
+Include the following questions and concise answers.
+
+**What is Setora?**
+
+Setora is an academic peer-to-peer lending prototype that connects simulated borrowers and investors through risk assessment, algorithmic matching, and audit records.
+
+**How does Setora assess risk?**
+
+It uses a machine-learning model trained on historical lending data to estimate the probability of default. The estimate is mapped to a risk grade and used to calculate an indicative interest rate.
+
+**How does the matching engine work?**
+
+A deterministic rule-based algorithm distributes available investor capital across eligible loan requests while respecting allocation constraints.
+
+**Does Setora involve real money?**
+
+No. The current platform is an academic demonstration. It does not process actual payments or real investments.
+
+**Why does Setora use blockchain?**
+
+A limited blockchain audit mechanism records hashes of selected loan lifecycle events to help verify the integrity of recorded event data.
+
+**Are the risk grades guarantees?**
+
+No. They are estimates generated by a model and should not be interpreted as guarantees of repayment or investment performance.
+
+---
+
+## 10. FINAL CALL TO ACTION
+
+Heading:
+
+"Find your place in the network."
+
+Supporting copy:
+
+"Whether you're exploring a borrowing opportunity or looking to understand how capital can be allocated, start with Setora."
+
+Buttons:
+- I'm Here to Borrow
+- I'm Here to Invest
+
+Each button should direct the visitor to the corresponding registration or login flow.
+
+---
+
+## 11. FOOTER
+
+Include:
+- Setora logo.
+- Primary slogan: "Capital, connected. Risk, made transparent."
+- Home.
+- About.
+- How It Works.
+- Borrower registration.
+- Investor registration.
+- Login.
+- Contact placeholder only if a real contact mechanism is implemented.
+
+Disclaimer:
+
+"Setora is an academic research and demonstration prototype. All loan applications, risk estimates, interest rates, allocations and funding activities are simulated. The platform does not facilitate actual lending, investment, payments or financial settlement. Risk estimates are not guarantees of repayment."
+
+---
+
+# 12. FULL AUTHENTICATION AND REGISTRATION SYSTEM
+
+This is mandatory. Do not implement authentication as decorative frontend screens.
+
+Implement a working authentication system connected to FastAPI and PostgreSQL.
+
+### A. Login page
+
+Fields:
+- Email address.
+- Password.
+
+Features:
+- Show/hide password.
+- Input validation.
+- Clear invalid-credentials message.
+- Loading state.
+- Successful login redirects to the correct dashboard based on role.
+- Session persistence across page refreshes.
+- Logout functionality.
+- Link to registration.
+- Link to password recovery only if a working recovery flow is implemented.
+
+Include:
+"Welcome back."
+"Continue where your financial journey begins."
+
+Do not create a fake Google login button unless actual OAuth integration is implemented.
+
+### B. Registration role selection
+
+When a visitor clicks Get Started, display two visually distinct options.
+
+**I want to borrow**
+
+"Explore a structured borrowing experience with transparent risk assessment and funding visibility."
+
+Button: "Continue as Borrower"
+
+**I want to invest**
+
+"Explore loan opportunities and understand how investor capital can be allocated."
+
+Button: "Continue as Investor"
+
+### C. Borrower registration
+
+Fields:
+- Full name.
+- Email.
+- Password.
+- Confirm password.
+- Required consent to terms and privacy notice.
+
+After registration, create the user account with the BORROWER role.
+
+Direct the user to the borrower profile completion page.
+
+### D. Investor registration
+
+Fields:
+- Full name.
+- Email.
+- Password.
+- Confirm password.
+- Required consent to terms and privacy notice.
+
+After registration, create the user account with the INVESTOR role.
+
+Direct the user to the investor profile completion page.
+
+The investor's available capital should be a simulated demonstration value, not actual deposited money.
+
+### E. Authentication backend
+
+Implement:
+- Password hashing using a secure password-hashing library.
+- JWT access tokens.
+- Secure authentication handling.
+- Role-based authorisation.
+- Protected endpoints.
+- Current-user endpoint.
+- Logout/session invalidation strategy appropriate to the implementation.
+- Duplicate email prevention.
+- Proper database constraints.
+- Input validation.
+- Controlled error responses.
+
+Do not store plaintext passwords.
+
+Do not hardcode secrets in source code.
+
+### F. Session handling
+
+The user should remain logged in after refreshing the page.
+
+Use a secure authentication approach appropriate to the deployment environment. Prefer HttpOnly, Secure, SameSite cookies for browser-based authentication when supported by the setup.
+
+Protect against unauthorised role changes.
+
+A borrower must not be able to become an investor simply by modifying a frontend request. Roles must be enforced by the backend.
+
+### G. Protected routing
+
+Public routes:
+- `/`
+- `/about`
+- `/how-it-works`
+- `/login`
+- `/register`
+- `/register/borrower`
+- `/register/investor`
+
+Borrower-only routes:
+- `/borrower/dashboard`
+- `/borrower/applications`
+- `/borrower/applications/new`
+- `/borrower/repayments`
+- `/borrower/audit`
+
+Investor-only routes:
+- `/investor/dashboard`
+- `/investor/marketplace`
+- `/investor/allocations`
+- `/investor/history`
+- `/investor/audit`
+
+Unauthenticated visitors attempting to access protected routes must be redirected to login.
+
+Authenticated users attempting to access the wrong role's dashboard must be redirected to their own dashboard or receive an appropriate forbidden response.
+
+Do not rely exclusively on frontend route guards. Enforce authorisation on the backend too.
+
+### H. Logout
+
+Provide a visible logout option in the authenticated navigation.
+
+On logout:
+- Invalidate the authentication session according to the chosen strategy.
+- Clear authentication state.
+- Redirect to the public landing page.
+- Ensure protected pages cannot be accessed through stale frontend state.
+
+### I. Authentication testing
+
+Test:
+- Successful borrower registration.
+- Successful investor registration.
+- Duplicate email.
+- Invalid email.
+- Weak password.
+- Incorrect password.
+- Successful login.
+- Invalid login.
+- Session persistence.
+- Logout.
+- Expired token.
+- Borrower accessing investor-only APIs.
+- Investor accessing borrower-only APIs.
+- Unauthenticated access to protected endpoints.
+
+---
+
+## 13. FINAL DESIGN REQUIREMENTS
+
+Maintain the established Setora palette:
+
+- Deep charcoal: `#111613`
+- Dark forest: `#1C2520`
+- Acid lime: `#D7FF78`
+- Mint green: `#56D6B0`
+- Warm ivory: `#F4F2EA`
+- Muted orange: `#E8A45E`
+- Soft red: `#F87171`
+
+Use dark backgrounds, restrained accents, strong typography, generous whitespace, subtle geometric motifs, and carefully designed layouts.
+
+The public page should be visually memorable without overwhelming visitors.
+
+The authentication pages should be simpler and more focused than the landing page.
+
+The authenticated dashboards should prioritise usability and information hierarchy over decoration.
+
+**The final impression should be a neo-retro-futuristic financial product with an editorial, architectural identity—not a generic AI-generated fintech template.**
+
+Implement all the above in the existing Setora repository and ensure that the public landing page, registration, login, protected routes, and logout are genuinely functional.

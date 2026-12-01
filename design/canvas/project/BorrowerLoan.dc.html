@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setora: loan detail</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:#070807;-webkit-font-smoothing:antialiased}
+a{color:#F4F2EA;text-decoration:none}a:hover{color:#D7FF78}
+@media (max-width:900px){
+.s-desk{display:none !important}
+}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column;background:#070807;color:#F4F2EA;font-family:Archivo,'Helvetica Neue',Arial,sans-serif;font-size:15px;line-height:1.5">
+<header style="border-bottom:1px solid #1C2520;padding:0 clamp(16px,4vw,48px)">
+<div style="max-width:1280px;margin:0 auto">
+<div style="display:flex;align-items:center;gap:14px;min-height:64px">
+<a href="BorrowerDashboard.dc.html" style="display:flex;align-items:center;min-height:44px"><img src="/_blob/bcfc0cd264330ec07d7db2c24da1fdfb" alt="Setora" width="500" height="100" style="display:block;height:26px;width:auto"></a>
+<span style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:3px 8px;background:#F4F2EA;color:#070807">BORROWER</span>
+<span style="flex:1"></span>
+<span class="s-desk" style="font-size:14px;color:#B4BAAF">Aarav Mehta</span>
+<a href="Main.dc.html" style="display:flex;align-items:center;min-height:44px;font-size:14px">Log out</a>
+</div>
+<nav aria-label="Borrower" style="display:flex;gap:28px;overflow-x:auto;white-space:nowrap;font-size:14.5px">
+<a href="BorrowerDashboard.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Dashboard</a>
+<a href="BorrowerApplications.dc.html" style="display:flex;align-items:center;min-height:46px;box-sizing:border-box;border-bottom:2px solid #D7FF78">Applications</a>
+<a href="BorrowerRepayments.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Repayments</a>
+<a href="BorrowerAudit.dc.html" style="display:flex;align-items:center;min-height:46px;color:#B4BAAF">Audit trail</a>
+</nav>
+</div>
+</header>
+<main style="flex:1;padding:clamp(20px,3vw,40px) clamp(16px,4vw,48px) 64px">
+<div style="max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:20px">
+<a href="BorrowerApplications.dc.html" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-size:14px;color:#B4BAAF">← Applications</a>
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px">
+<h1 style="margin:0;font-stretch:125%;font-weight:600;font-size:clamp(28px,2.8vw,40px);line-height:1.05;letter-spacing:-.02em">Loan LN-7Q4K2M</h1>
+<span style="display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:#56D6B0;white-space:nowrap"><span style="width:7px;height:7px;border-radius:50%;background:#56D6B0"></span>FULLY FUNDED</span>
+</div>
+<p style="margin:0;font-size:16px;color:#B4BAAF"><span style="font-family:var(--mono);color:#F4F2EA">₹1,00,000</span> · 24 months · Home improvement</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="BorrowerRepayments.dc.html" style="display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:#D7FF78;color:#070807;font-weight:600;font-size:15px;border-radius:12px 0 12px 0;white-space:nowrap">Record repayment</a>
+<a href="BorrowerAudit.dc.html" style="display:inline-flex;align-items:center;min-height:46px;box-sizing:border-box;padding:0 20px;border:1px solid #6B766C;font-weight:500;font-size:15px;border-radius:12px 0 12px 0;white-space:nowrap">Audit history</a>
+</div>
+</div>
+<ol style="list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:24px 0">
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#56D6B0"></span><span style="font-weight:500">Submitted</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">02 Aug 2026, 10:14</span></li>
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#56D6B0"></span><span style="font-weight:500">Assessed</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">02 Aug 2026, 10:14</span></li>
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#56D6B0"></span><span style="font-weight:500">Available for matching</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">02 Aug 2026, 10:15</span></li>
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#56D6B0"></span><span style="font-weight:500">Partially funded</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">03 Aug 2026, 14:02</span></li>
+<li style="border-top:1px solid #3B4A40;padding-right:16px;display:flex;flex-direction:column;align-items:flex-start;gap:3px"><span style="width:11px;height:11px;margin:-6px 0 12px;border-radius:50%;background:#D7FF78"></span><span style="font-weight:600;color:#D7FF78">Fully funded</span><span style="font-family:var(--mono);font-size:12.5px;color:#A9B0A6">04 Aug 2026, 16:31</span></li>
+</ol>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:16px;margin-top:8px">
+<section style="box-sizing:border-box;min-width:0;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.4vw,32px);display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Risk assessment</h2>
+<div role="img" aria-label="Risk grade B on a scale from A to F" style="display:flex;gap:6px;font-stretch:125%;font-weight:600;font-size:17px">
+<span style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">A</span>
+<span style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;background:#D7FF78;color:#070807">B</span>
+<span style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">C</span>
+<span style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">D</span>
+<span style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">E</span>
+<span style="display:flex;align-items:center;justify-content:center;width:42px;height:42px;box-sizing:border-box;border:1px solid #3B4A40;color:#8C968C">F</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:13.5px;color:#A9B0A6">Estimated probability of default</span><span style="font-family:var(--mono);font-size:34px;line-height:1.15">7.4%</span></div>
+<dl style="margin:0;display:flex;flex-direction:column;font-size:14px">
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #232D27"><dt style="color:#A9B0A6">Model version</dt><dd style="margin:0;font-family:var(--mono)">xgb-1.0.0</dd></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #232D27"><dt style="color:#A9B0A6">Assessed</dt><dd style="margin:0;font-family:var(--mono)">02 Aug 2026, 10:14</dd></div>
+</dl>
+<p style="margin:auto 0 0;font-size:13.5px;line-height:1.6;color:#B4BAAF">Estimated by a model trained on historical lending data. A grade is not a guarantee of repayment.</p>
+</section>
+<section style="box-sizing:border-box;min-width:0;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.4vw,32px);display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Indicative pricing</h2>
+<div style="display:flex;flex-direction:column;font-size:15px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid #232D27"><span style="color:#B4BAAF">Base rate</span><span style="font-family:var(--mono);font-size:18px">8.00%</span></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-top:1px solid #232D27"><span style="color:#B4BAAF">+ Risk premium for grade B</span><span style="font-family:var(--mono);font-size:18px">4.50%</span></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0 0;border-top:1px solid #F4F2EA"><span style="font-weight:600">Indicative interest rate</span><span style="font-family:var(--mono);font-size:34px;line-height:1.15;color:#D7FF78">12.50%</span></div>
+</div>
+<p style="margin:auto 0 0;font-size:13.5px;line-height:1.6;color:#B4BAAF">Indicative Interest Rate = Base Rate + Risk Premium, per year. Pricing is calculated by its own component, separate from the risk model.</p>
+</section>
+<section style="box-sizing:border-box;min-width:0;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.4vw,32px);display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Main factors</h2>
+<div style="display:flex;flex-direction:column;gap:13px;font-size:14px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="display:flex;justify-content:space-between;gap:16px"><span>Debt-to-income ratio</span><span style="font-family:var(--mono);color:#B4BAAF">0.31</span></div><div aria-hidden="true" style="height:6px;background:#1C2520"><div style="width:100%;height:100%;background:#D7FF78"></div></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="display:flex;justify-content:space-between;gap:16px"><span>Annual income</span><span style="font-family:var(--mono);color:#B4BAAF">0.24</span></div><div aria-hidden="true" style="height:6px;background:#1C2520"><div style="width:77%;height:100%;background:#D7FF78"></div></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="display:flex;justify-content:space-between;gap:16px"><span>Loan amount</span><span style="font-family:var(--mono);color:#B4BAAF">0.18</span></div><div aria-hidden="true" style="height:6px;background:#1C2520"><div style="width:58%;height:100%;background:#D7FF78"></div></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="display:flex;justify-content:space-between;gap:16px"><span>Employment tenure</span><span style="font-family:var(--mono);color:#B4BAAF">0.15</span></div><div aria-hidden="true" style="height:6px;background:#1C2520"><div style="width:48%;height:100%;background:#D7FF78"></div></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="display:flex;justify-content:space-between;gap:16px"><span>Loan duration</span><span style="font-family:var(--mono);color:#B4BAAF">0.12</span></div><div aria-hidden="true" style="height:6px;background:#1C2520"><div style="width:39%;height:100%;background:#D7FF78"></div></div></div>
+</div>
+<p style="margin:auto 0 0;font-size:13.5px;line-height:1.6;color:#B4BAAF">Model feature importance: how much the model relies on each input overall. It is not proof of what causes default.</p>
+</section>
+</div>
+<section style="box-sizing:border-box;background:#111613;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:22px">
+<h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Funding and allocation</h2>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:16px 24px">
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Requested</dt><dd style="margin:0;font-family:var(--mono);font-size:24px">₹1,00,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Funded</dt><dd style="margin:0;font-family:var(--mono);font-size:24px">₹1,00,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Remaining</dt><dd style="margin:0;font-family:var(--mono);font-size:24px">₹0</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13.5px;color:#A9B0A6">Funding progress</dt><dd style="margin:0;font-family:var(--mono);font-size:24px">100%</dd></div>
+</dl>
+<div role="img" aria-label="Allocation: Investor A 40 percent, Investor B 35 percent, Investor C 25 percent" style="display:flex;gap:3px;height:34px;font-family:var(--mono);font-size:12.5px;font-weight:500;color:#070807">
+<span style="width:40%;display:flex;align-items:center;padding-left:12px;box-sizing:border-box;background:#D7FF78">A · 40%</span>
+<span style="width:35%;display:flex;align-items:center;padding-left:12px;box-sizing:border-box;background:#56D6B0">B · 35%</span>
+<span style="width:25%;display:flex;align-items:center;padding-left:12px;box-sizing:border-box;background:#F4F2EA">C · 25%</span>
+</div>
+<div style="overflow-x:auto">
+<div style="min-width:560px;font-size:14.5px">
+<div style="display:grid;grid-template-columns:1.4fr 1fr .8fr 1.4fr;gap:16px;padding:10px 0;font-size:12.5px;color:#A9B0A6"><span>Investor</span><span>Amount allocated</span><span>Share</span><span>Allocated</span></div>
+<div style="display:grid;grid-template-columns:1.4fr 1fr .8fr 1.4fr;align-items:center;gap:16px;padding:13px 0;border-top:1px solid #232D27"><span style="display:flex;align-items:center;gap:12px"><span style="width:10px;height:10px;background:#D7FF78"></span>Investor A</span><span style="font-family:var(--mono)">₹40,000</span><span style="font-family:var(--mono)">40%</span><span style="font-family:var(--mono);font-size:13px;color:#B4BAAF">03 Aug 2026, 14:02</span></div>
+<div style="display:grid;grid-template-columns:1.4fr 1fr .8fr 1.4fr;align-items:center;gap:16px;padding:13px 0;border-top:1px solid #232D27"><span style="display:flex;align-items:center;gap:12px"><span style="width:10px;height:10px;background:#56D6B0"></span>Investor B</span><span style="font-family:var(--mono)">₹35,000</span><span style="font-family:var(--mono)">35%</span><span style="font-family:var(--mono);font-size:13px;color:#B4BAAF">03 Aug 2026, 14:02</span></div>
+<div style="display:grid;grid-template-columns:1.4fr 1fr .8fr 1.4fr;align-items:center;gap:16px;padding:13px 0;border-top:1px solid #232D27"><span style="display:flex;align-items:center;gap:12px"><span style="width:10px;height:10px;background:#F4F2EA"></span>Investor C</span><span style="font-family:var(--mono)">₹25,000</span><span style="font-family:var(--mono)">25%</span><span style="font-family:var(--mono);font-size:13px;color:#B4BAAF">04 Aug 2026, 16:31</span></div>
+</div>
+</div>
+<p style="margin:0;font-size:13.5px;line-height:1.6;color:#B4BAAF">Investors are shown by reference only. A loan is marked fully funded once the whole amount is allocated and committed.</p>
+</section>
+<section style="box-sizing:border-box;border:1px solid #232D27;border-radius:28px 0 28px 0;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:18px">
+<h2 style="margin:0;font-stretch:112%;font-weight:600;font-size:17px">Application details</h2>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px 24px">
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Loan purpose</dt><dd style="margin:0">Home improvement</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Loan duration</dt><dd style="margin:0">24 months</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Annual income</dt><dd style="margin:0;font-family:var(--mono)">₹6,00,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Existing monthly debt obligations</dt><dd style="margin:0;font-family:var(--mono)">₹8,000</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Employment status</dt><dd style="margin:0">Salaried</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Employment tenure</dt><dd style="margin:0">3 to 5 years</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Home ownership</dt><dd style="margin:0">Rent</dd></div>
+<div style="display:flex;flex-direction:column;gap:2px"><dt style="font-size:13px;color:#A9B0A6">Submitted</dt><dd style="margin:0;font-family:var(--mono)">02 Aug 2026, 10:14</dd></div>
+</dl>
+</section>
+</div>
+</main>
+<footer style="border-top:1px solid #1C2520;padding:16px clamp(16px,4vw,48px)"><div style="max-width:1280px;margin:0 auto;font-size:12.5px;color:#8C968C">Simulated academic prototype. No real money is transferred, and risk estimates are not guarantees of repayment.</div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

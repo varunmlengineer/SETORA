@@ -1,0 +1,29 @@
+# Web API
+fastapi==0.162.5
+uvicorn[standard]==0.54.0
+pydantic==2.14.3
+pydantic-settings==2.16.2
+email-validator==2.3.0
+
+# Database
+SQLAlchemy==2.1.8
+alembic==1.20.1
+psycopg[binary]==3.3.9
+
+# Authentication
+PyJWT==2.15.1
+argon2-cffi==25.1.0
+
+# Risk model (versions are pinned because the saved model is a pickle)
+pandas==3.1.1
+numpy==2.5.4
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+
+# Blockchain audit adapter
+web3==8.0.0
+
+# Tests
+pytest==9.2.0
+httpx2==2.16.0

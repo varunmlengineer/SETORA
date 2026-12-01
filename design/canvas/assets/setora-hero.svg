@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 -130 840 930" width="840" height="930" fill="none">
+  <title>Setora: a beacon tower beneath an orbit of connected capital sources</title>
+  <defs>
+    <!-- planet: lit from upper left, falling away to black -->
+    <radialGradient id="planet" cx="0.33" cy="0.27" r="0.84" fx="0.29" fy="0.22">
+      <stop offset="0" stop-color="#F8F7EE"/>
+      <stop offset="0.26" stop-color="#E6E9D0"/>
+      <stop offset="0.5" stop-color="#A9B38B"/>
+      <stop offset="0.72" stop-color="#46523F"/>
+      <stop offset="0.9" stop-color="#131814"/>
+      <stop offset="1" stop-color="#090B0A"/>
+    </radialGradient>
+    <linearGradient id="ground" gradientUnits="userSpaceOnUse" x1="0" y1="610" x2="0" y2="800">
+      <stop offset="0" stop-color="#111613"/>
+      <stop offset="0.35" stop-color="#0B0E0C"/>
+      <stop offset="1" stop-color="#070807"/>
+    </linearGradient>
+    <radialGradient id="haze" gradientUnits="userSpaceOnUse" cx="548" cy="610" r="340" gradientTransform="translate(0 610) scale(1 0.17) translate(0 -610)">
+      <stop offset="0" stop-color="#D7FF78" stop-opacity="0.34"/>
+      <stop offset="0.45" stop-color="#D7FF78" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#D7FF78" stop-opacity="0"/>
+    </radialGradient>
+    <!-- tower faces -->
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5E6B52"/>
+      <stop offset="0.45" stop-color="#2E3A2F"/>
+      <stop offset="1" stop-color="#111613"/>
+    </linearGradient>
+    <linearGradient id="faceFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B9779"/>
+      <stop offset="0.6" stop-color="#55624C"/>
+      <stop offset="1" stop-color="#232C24"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141A16"/>
+      <stop offset="0.5" stop-color="#0B0E0C"/>
+      <stop offset="1" stop-color="#070807"/>
+    </linearGradient>
+    <linearGradient id="shadeFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3C4838"/>
+      <stop offset="1" stop-color="#141A16"/>
+    </linearGradient>
+    <linearGradient id="limeFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D7FF78"/>
+      <stop offset="0.75" stop-color="#C6EE68"/>
+      <stop offset="1" stop-color="#8FB04A"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4F2EA"/>
+      <stop offset="0.7" stop-color="#F4F2EA" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#F4F2EA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="dome" cx="0.32" cy="0.2" r="0.95">
+      <stop offset="0" stop-color="#E9EAD6"/>
+      <stop offset="0.4" stop-color="#8E987A"/>
+      <stop offset="0.8" stop-color="#1F2721"/>
+      <stop offset="1" stop-color="#0B0E0C"/>
+    </radialGradient>
+    <linearGradient id="road" gradientUnits="userSpaceOnUse" x1="0" y1="610" x2="0" y2="800">
+      <stop offset="0" stop-color="#A9CF5C"/>
+      <stop offset="0.3" stop-color="#D7FF78"/>
+      <stop offset="1" stop-color="#D7FF78"/>
+    </linearGradient>
+    <!-- soft edges so the scene dissolves into the page -->
+    <linearGradient id="fadeX" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="250" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="edgeFade" maskUnits="userSpaceOnUse" x="-90" y="-130" width="970" height="930">
+      <rect x="-90" y="-130" width="970" height="930" fill="url(#fadeX)"/>
+    </mask>
+    <radialGradient id="gridFade" gradientUnits="userSpaceOnUse" cx="500" cy="300" r="500">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask" maskUnits="userSpaceOnUse" x="-90" y="-130" width="970" height="930">
+      <rect x="-90" y="-130" width="970" height="930" fill="url(#gridFade)"/>
+    </mask>
+    <clipPath id="sky"><rect x="-90" y="-130" width="970" height="740"/></clipPath>
+    <clipPath id="land"><rect x="-90" y="610" width="970" height="190"/></clipPath>
+    <!-- print grain -->
+    <filter id="grain" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="1.15" numOctaves="2" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.03  0 0 0 0 0.04  0 0 0 0 0.03  0 0 0 -2.6 1.16"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#sky)">
+    <!-- technical grid -->
+    <g mask="url(#gridMask)" stroke="#1C2520" stroke-width="1">
+      <path vector-effect="non-scaling-stroke" d="M-90 -30H880M-90 80H880M-90 190H880M-90 300H880M-90 410H880M-90 520H880"/>
+      <path vector-effect="non-scaling-stroke" d="M60 -130V610M170 -130V610M280 -130V610M390 -130V610M500 -130V610M610 -130V610M720 -130V610M830 -130V610"/>
+    </g>
+    <!-- registration marks -->
+    <g stroke="#56655A" stroke-width="1">
+      <path vector-effect="non-scaling-stroke" d="M163 190h14M170 183v14"/>
+      <path vector-effect="non-scaling-stroke" d="M823 410h14M830 403v14"/>
+      <path vector-effect="non-scaling-stroke" d="M53 520h14M60 513v14"/>
+      <path vector-effect="non-scaling-stroke" d="M53 -30h14M60 -37v14"/>
+    </g>
+    <!-- distant points -->
+    <g fill="#F4F2EA">
+      <circle cx="96" cy="118" r="1.2" opacity="0.55"/>
+      <circle cx="132" cy="246" r="0.9" opacity="0.4"/>
+      <circle cx="318" cy="104" r="1" opacity="0.5"/>
+      <circle cx="452" cy="-78" r="1.1" opacity="0.5"/>
+      <circle cx="604" cy="-92" r="0.9" opacity="0.45"/>
+      <circle cx="716" cy="150" r="1.1" opacity="0.5"/>
+      <circle cx="858" cy="258" r="1" opacity="0.5"/>
+      <circle cx="842" cy="470" r="1.2" opacity="0.5"/>
+      <circle cx="104" cy="432" r="1" opacity="0.4"/>
+      <circle cx="196" cy="486" r="0.9" opacity="0.4"/>
+      <circle cx="138" cy="-64" r="1" opacity="0.45"/>
+      <circle cx="812" cy="-52" r="1.1" opacity="0.45"/>
+      <circle cx="252" cy="-104" r="0.9" opacity="0.4"/>
+    </g>
+
+    <!-- outer orbit, dashed, with dial ticks -->
+    <circle vector-effect="non-scaling-stroke" cx="500" cy="395" r="425" stroke="#3B4A40" stroke-width="1" stroke-dasharray="2 6"/>
+    <path vector-effect="non-scaling-stroke" stroke="#3B4A40" stroke-width="1" d="M77.3 350.6L71.4 349.9M84.3 306.6L78.4 305.4M95.8 263.7L90.1 261.8M111.7 222.1L106.3 219.7M131.9 182.5L121.5 176.5M156.2 145.2L151.3 141.7M184.2 110.6L179.7 106.6M215.6 79.2L211.6 74.7M250.2 51.2L246.7 46.3M287.5 26.9L281.5 16.5M327.1 6.7L324.7 1.3M368.7 -9.2L366.8 -14.9M411.6 -20.7L410.4 -26.6M455.6 -27.7L454.9 -33.6M500 -30L500 -42M544.4 -27.7L545.1 -33.6M588.4 -20.7L589.6 -26.6M631.3 -9.2L633.2 -14.9M672.9 6.7L675.3 1.3M712.5 26.9L718.5 16.5M749.8 51.2L753.3 46.3M815.8 110.6L820.3 106.6M843.8 145.2L848.7 141.7M868.1 182.5L878.5 176.5"/>
+    <!-- inner orbit -->
+    <circle vector-effect="non-scaling-stroke" cx="500" cy="395" r="350" stroke="#D7FF78" stroke-width="1.25" opacity="0.9"/>
+
+    <!-- the network: capital sources linking to the beacon -->
+    <g stroke="#D7FF78" stroke-width="1" opacity="0.8">
+      <path vector-effect="non-scaling-stroke" d="M239.9 160.8L548 75"/>
+      <path vector-effect="non-scaling-stroke" d="M386.1 64.1L548 75"/>
+      <path vector-effect="non-scaling-stroke" d="M664.3 86L548 75"/>
+      <path vector-effect="non-scaling-stroke" d="M793.5 204.4L548 75"/>
+    </g>
+    <g stroke="#F4F2EA" stroke-width="0.8" opacity="0.38">
+      <path vector-effect="non-scaling-stroke" d="M160.4 310.3L239.9 160.8"/>
+      <path vector-effect="non-scaling-stroke" d="M843.6 328.2L793.5 204.4"/>
+      <path vector-effect="non-scaling-stroke" d="M268.5 38.6L239.9 160.8"/>
+      <path vector-effect="non-scaling-stroke" d="M268.5 38.6L386.1 64.1"/>
+      <path vector-effect="non-scaling-stroke" d="M784.4 79.2L664.3 86"/>
+      <path vector-effect="non-scaling-stroke" d="M784.4 79.2L793.5 204.4"/>
+    </g>
+
+    <!-- planet -->
+    <circle cx="500" cy="395" r="285" fill="url(#planet)"/>
+
+    <!-- light pooling at the foot of the city -->
+    <rect x="150" y="540" width="800" height="70" fill="url(#haze)"/>
+
+    <!-- skyline, far row -->
+    <path d="M398 610V452l18-22v180z" fill="url(#faceFar)"/>
+    <path d="M416 430l14 16v164h-14z" fill="url(#shadeFar)"/>
+    <path d="M660 610V392h20v218z" fill="url(#faceFar)"/>
+    <path d="M680 392l14 10v208h-14z" fill="url(#shadeFar)"/>
+    <path d="M712 610V470l10-30v170z" fill="url(#faceFar)"/>
+    <path d="M722 440l10 30v140h-10z" fill="url(#shadeFar)"/>
+
+    <!-- skyline, near row -->
+    <path d="M446 610V330l40-52v332z" fill="url(#face)"/>
+    <path d="M486 278l22 34v298h-22z" fill="url(#shade)"/>
+    <path vector-effect="non-scaling-stroke" d="M446.75 610V330.5" stroke="url(#edge)" stroke-width="1.5"/>
+    <path vector-effect="non-scaling-stroke" d="M446 330l40-52" stroke="#F4F2EA" stroke-width="1" opacity="0.7"/>
+
+    <path d="M588 610V268l18-36v378z" fill="url(#face)"/>
+    <path d="M606 232l36 60v318h-36z" fill="url(#shade)"/>
+    <path vector-effect="non-scaling-stroke" d="M588.75 610V268.5" stroke="url(#edge)" stroke-width="1.5"/>
+    <path vector-effect="non-scaling-stroke" d="M588 268l18-36" stroke="#F4F2EA" stroke-width="1" opacity="0.7"/>
+
+    <!-- central beacon tower -->
+    <path d="M524 610L537 344H548V610z" fill="url(#limeFace)"/>
+    <path d="M548 344H559L572 610H548z" fill="url(#shade)"/>
+    <path d="M541.5 344L545 172H548V344z" fill="#D7FF78"/>
+    <path d="M548 172H551L554.5 344H548z" fill="#0B0E0C"/>
+    <path vector-effect="non-scaling-stroke" d="M548 172V75" stroke="#F4F2EA" stroke-width="1.5"/>
+
+    <!-- domes -->
+    <path d="M296 610a50 50 0 01100 0z" fill="url(#dome)"/>
+    <path d="M736 610a84 76 0 01168 0z" fill="url(#dome)"/>
+    <path vector-effect="non-scaling-stroke" d="M820 534v76M778 544c-10 20-14 42-14 66M862 544c10 20 14 42 14 66" stroke="#070807" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- land -->
+  <g clip-path="url(#land)">
+    <g mask="url(#edgeFade)">
+      <rect x="-90" y="610" width="970" height="190" fill="url(#ground)"/>
+      <!-- receding contour lines -->
+      <path vector-effect="non-scaling-stroke" stroke="#1C2520" stroke-width="1" d="M-90 618H880M-90 629H880M-90 644H880M-90 664H880M-90 691H880M-90 727H880M-90 774H880"/>
+      <path vector-effect="non-scaling-stroke" stroke="#161D19" stroke-width="1" d="M548 610L-420 800M548 610L-90 800M548 610L240 800M548 610L548 800M548 610L860 800M548 610L1180 800M548 610L1500 800"/>
+      <path vector-effect="non-scaling-stroke" d="M-90 610.5H880" stroke="#3B4A40" stroke-width="1"/>
+      <!-- tributaries: thinner streams joining the main course -->
+      <path vector-effect="non-scaling-stroke" d="M-90 668C120 660 380 640 548 611" stroke="#D7FF78" stroke-width="1" opacity="0.55"/>
+      <path vector-effect="non-scaling-stroke" d="M880 716C800 690 742 668 716 648" stroke="#D7FF78" stroke-width="1" opacity="0.55"/>
+      <path vector-effect="non-scaling-stroke" d="M880 668C820 658 770 650 728 640" stroke="#56D6B0" stroke-width="1" opacity="0.6"/>
+    </g>
+    <!-- the course capital takes -->
+    <path d="M546 610C596 616 676 624 662 642C640 668 392 684 286 734C236 758 188 782 150 800H430C446 770 478 746 534 722C612 690 736 672 708 640C692 622 606 614 550 610Z" fill="url(#road)"/>
+  </g>
+
+  <!-- nodes -->
+  <g fill="#D7FF78">
+    <circle cx="239.9" cy="160.8" r="5.5"/>
+    <circle cx="386.1" cy="64.1" r="5.5"/>
+    <circle cx="664.3" cy="86" r="5.5"/>
+    <circle cx="793.5" cy="204.4" r="5.5"/>
+  </g>
+  <g stroke="#D7FF78" stroke-width="1" opacity="0.45">
+    <circle vector-effect="non-scaling-stroke" cx="239.9" cy="160.8" r="12"/>
+    <circle vector-effect="non-scaling-stroke" cx="386.1" cy="64.1" r="12"/>
+    <circle vector-effect="non-scaling-stroke" cx="664.3" cy="86" r="12"/>
+    <circle vector-effect="non-scaling-stroke" cx="793.5" cy="204.4" r="12"/>
+  </g>
+  <g fill="#F4F2EA">
+    <circle cx="160.4" cy="310.3" r="3.2"/>
+    <circle cx="843.6" cy="328.2" r="3.2"/>
+    <circle cx="268.5" cy="38.6" r="3.2"/>
+    <circle cx="784.4" cy="79.2" r="3.2"/>
+  </g>
+  <!-- beacon -->
+  <circle vector-effect="non-scaling-stroke" cx="548" cy="75" r="20" stroke="#D7FF78" stroke-width="1" opacity="0.35"/>
+  <circle vector-effect="non-scaling-stroke" cx="548" cy="75" r="11" stroke="#D7FF78" stroke-width="1.25"/>
+  <circle cx="548" cy="75" r="5" fill="#F4F2EA"/>
+
+  <!-- grain -->
+  <rect x="140" y="20" width="740" height="780" filter="url(#grain)" opacity="0.42"/>
+</svg>
